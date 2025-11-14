@@ -69,3 +69,50 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 - **Disciplina:** Processamento Digital de Sinais e Imagens
 
 </p>
+
+---
+
+## 🧰 Uso do script `scripts/md_to_json.py`
+
+Esta seção descreve para que serve o script `scripts/md_to_json.py` e como executá‑lo.
+
+- **O que faz:** converte um arquivo Markdown contendo um dicionário de regionalismos (termos em negrito `**TERMO**`, definição e exemplos entre aspas) para um arquivo JSON estruturado.
+- **Formato esperado (por linha no MD):** `**TERMO** - Definição. "Exemplo de uso"` — linhas que não contêm `**TERMO**` serão ignoradas.
+
+### Requisitos
+
+- Python 3.8+ (executar `python --version` para verificar).
+
+### Argumentos
+
+- `--input` / `-i`: caminho do arquivo Markdown de entrada (obrigatório)
+- `--output` / `-o`: caminho do arquivo JSON de saída (obrigatório)
+- `--regiao` / `-r`: nome da região (obrigatório). Valores aceitos: `nordeste`, `goiano`, `nordestino`
+- `--verbose` / `-v`: ativa modo verbose (DEBUG)
+
+### Exemplo de execução (PowerShell)
+
+```powershell
+python .\scripts\md_to_json.py -i .\data\goiano.md -o .\data\raw\goiano.json -r goiano
+
+python .\scripts\md_to_json.py -i .\data\nordestino.md -o .\data\raw\nordestino.json -r nordestino -v
+```
+
+### Saída
+
+O arquivo JSON gerado terá a estrutura principal:
+
+- `regiao`: nome da região informada
+- `versao`: versão do schema (atualmente `1.0`)
+- `termos`: lista de objetos, cada um com `id`, `termo`, `definicao`, `categoria`, `exemplos`, `tags`.
+
+Campos como `categoria` e `tags` são placeholders vazios no momento e podem ser preenchidos posteriormente.
+
+### Observações
+
+- Certifique‑se de que o arquivo Markdown esteja em UTF-8 para evitar problemas de codificação.
+- Se o seu Markdown usa outro formato (por exemplo, listas ou headings em vez de linhas com `**TERMO**`), o parser atual pode não extrair todos os termos; podemos estender o parser se precisar.
+
+---
+
+Se quiser, posso: executar o script com os arquivos `data/goiano.md` e `data/nordestino.md` e mostrar os JSONs gerados, ou ajustar o README com mais detalhes.
