@@ -1,0 +1,942 @@
+{
+  "metadata": {
+    "versao": "1.0",
+    "projeto": "Sotaque Information Retriever",
+    "data_criacao": "2025-01-15",
+    "autor": "Wagner Victor Alves de Menezes",
+    "instituicao": "UFG - Universidade Federal de Goiás",
+    "estatisticas": {
+      "total_mapeamentos": 42,
+      "termos_goianos_mapeados": 41,
+      "cobertura_percentual": 58.6,
+      "confianca_alta": 32,
+      "confianca_media": 10
+    }
+  },
+  "mapeamentos": [
+    {
+      "id": "001",
+      "origem": {
+        "regiao": "goiano",
+        "id": "001",
+        "termo": "ALUGAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "444",
+          "termo": "LERIADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam conversa fiada",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "002",
+      "origem": {
+        "regiao": "goiano",
+        "id": "004",
+        "termo": "AZUCRINAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "017",
+          "termo": "APOQUENTAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam perturbar, aborrecer, chatear",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "003",
+      "origem": {
+        "regiao": "goiano",
+        "id": "007",
+        "termo": "BÃO DEMAIS DA CONTA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "022",
+          "termo": "ARRETADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo_positivo",
+        "confianca": "media",
+        "justificativa": "ambos indicam algo muito bom/excelente",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "004",
+      "origem": {
+        "regiao": "goiano",
+        "id": "009",
+        "termo": "BAÚ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "757",
+          "termo": "SOPA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam ônibus",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "005",
+      "origem": {
+        "regiao": "goiano",
+        "id": "010",
+        "termo": "BUZÚ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "757",
+          "termo": "SOPA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam ônibus",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "006",
+      "origem": {
+        "regiao": "goiano",
+        "id": "011",
+        "termo": "CABOCO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "096",
+          "termo": "CABRA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam rapaz, cara, indivíduo",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "007",
+      "origem": {
+        "regiao": "goiano",
+        "id": "013",
+        "termo": "CARCÁ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "075",
+          "termo": "BOTAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "media",
+        "justificativa": "carcá = enfiar/colocar, botar = colocar/pôr",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "008",
+      "origem": {
+        "regiao": "goiano",
+        "id": "017",
+        "termo": "CUSTOSO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "206",
+          "termo": "CUSTOSO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo",
+        "confianca": "media",
+        "justificativa": "mesmo termo, definições ligeiramente diferentes",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "009",
+      "origem": {
+        "regiao": "goiano",
+        "id": "018",
+        "termo": "DAR RATA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "680",
+          "termo": "RATA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "expressão",
+        "confianca": "alta",
+        "justificativa": "ambos significam gafe, passar vergonha",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "010",
+      "origem": {
+        "regiao": "goiano",
+        "id": "020",
+        "termo": "DEMAIS DA CONTA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "653",
+          "termo": "PRA DANAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "expressão_intensidade",
+        "confianca": "alta",
+        "justificativa": "ambos intensificadores que significam muito, grande quantidade",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "011",
+      "origem": {
+        "regiao": "goiano",
+        "id": "023",
+        "termo": "ESPIA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "305",
+          "termo": "ESPIAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam olhar, observar",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "012",
+      "origem": {
+        "regiao": "goiano",
+        "id": "024",
+        "termo": "ESTROVAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "255",
+          "termo": "EMPATAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam atrapalhar, perturbar",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "013",
+      "origem": {
+        "regiao": "goiano",
+        "id": "026",
+        "termo": "FERA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "494",
+          "termo": "MASSA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo_positivo",
+        "confianca": "media",
+        "justificativa": "fera = bom/bonito, massa = bom/bacana",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "014",
+      "origem": {
+        "regiao": "goiano",
+        "id": "027",
+        "termo": "FERRADO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "429",
+          "termo": "LASCADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam encrencado, com problemas",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "015",
+      "origem": {
+        "regiao": "goiano",
+        "id": "031",
+        "termo": "FREVO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "025",
+          "termo": "ASSUSTADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "media",
+        "justificativa": "frevo = festa/multidão, assustado = baile caseiro",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "016",
+      "origem": {
+        "regiao": "goiano",
+        "id": "034",
+        "termo": "GRILAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "399",
+          "termo": "INVOCADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo",
+        "confianca": "alta",
+        "justificativa": "grilar = ficar bravo, invocado = com raiva",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "017",
+      "origem": {
+        "regiao": "goiano",
+        "id": "036",
+        "termo": "LASCADO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "429",
+          "termo": "LASCADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico com mesmo significado",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "018",
+      "origem": {
+        "regiao": "goiano",
+        "id": "037",
+        "termo": "LATADA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "431",
+          "termo": "LASQUEIRA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "latada = enrascada, lasqueira = confusão/encrenca",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "019",
+      "origem": {
+        "regiao": "goiano",
+        "id": "039",
+        "termo": "MASSA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "022",
+          "termo": "ARRETADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo_positivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam bom, legal, excelente",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "020",
+      "origem": {
+        "regiao": "goiano",
+        "id": "040",
+        "termo": "MOCORONGO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "069",
+          "termo": "BOCÓ"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam bobo, tolo, pessoa boba",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "021",
+      "origem": {
+        "regiao": "goiano",
+        "id": "042",
+        "termo": "NEGÓCIO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "547",
+          "termo": "NEGOÇA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos usados para coisa que não se lembra o nome",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "022",
+      "origem": {
+        "regiao": "goiano",
+        "id": "043",
+        "termo": "NÓÓÓ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "565",
+          "termo": "OXENTE"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "interjeição",
+        "confianca": "media",
+        "justificativa": "ambas expressões de surpresa/espanto",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "023",
+      "origem": {
+        "regiao": "goiano",
+        "id": "046",
+        "termo": "PAIA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "573",
+          "termo": "PAIA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo_negativo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico com mesmo significado",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "024",
+      "origem": {
+        "regiao": "goiano",
+        "id": "047",
+        "termo": "PEIA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "616",
+          "termo": "PEIA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico, ambos significam surra",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "025",
+      "origem": {
+        "regiao": "goiano",
+        "id": "048",
+        "termo": "PELEJAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "621",
+          "termo": "PELEJAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico - tentar, insistir, batalhar",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "026",
+      "origem": {
+        "regiao": "goiano",
+        "id": "049",
+        "termo": "PINDAÍBA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "633",
+          "termo": "PINDAÍBA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico - sem dinheiro, liso",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "027",
+      "origem": {
+        "regiao": "goiano",
+        "id": "050",
+        "termo": "PINICAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "636",
+          "termo": "PINICAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico - coçar, causar coceira",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "028",
+      "origem": {
+        "regiao": "goiano",
+        "id": "052",
+        "termo": "PIZÊRO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "337",
+          "termo": "FORROBODÓ"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam bagunça, confusão",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "029",
+      "origem": {
+        "regiao": "goiano",
+        "id": "053",
+        "termo": "PREGO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "196",
+          "termo": "CRICRI"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos significam chato, pessoa chata",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "030",
+      "origem": {
+        "regiao": "goiano",
+        "id": "055",
+        "termo": "PURGANTE"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "196",
+          "termo": "CRICRI"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "purgante = chato/enjoado, cricri = chato/insistente",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "031",
+      "origem": {
+        "regiao": "goiano",
+        "id": "056",
+        "termo": "QUANDO É FÉ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "761",
+          "termo": "SUPETÃO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "expressão_temporal",
+        "confianca": "alta",
+        "justificativa": "ambos significam de repente, algo inesperado",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "032",
+      "origem": {
+        "regiao": "goiano",
+        "id": "059",
+        "termo": "RATA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "680",
+          "termo": "RATA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "termo idêntico - gafe, fora",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "033",
+      "origem": {
+        "regiao": "goiano",
+        "id": "060",
+        "termo": "RENSGA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "249",
+          "termo": "EITA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "interjeição",
+        "confianca": "media",
+        "justificativa": "ambas expressam admiração, espanto, surpresa",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "034",
+      "origem": {
+        "regiao": "goiano",
+        "id": "061",
+        "termo": "RIDICO"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "013",
+          "termo": "AMARRADO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "adjetivo",
+        "confianca": "media",
+        "justificativa": "ridico = egoísta, amarrado = mesquinho",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "035",
+      "origem": {
+        "regiao": "goiano",
+        "id": "062",
+        "termo": "RODEIA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "024",
+          "termo": "ARRUDIAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam dar a volta",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "036",
+      "origem": {
+        "regiao": "goiano",
+        "id": "063",
+        "termo": "SÔ"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "819",
+          "termo": "VEIO"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "expressão_coloquial",
+        "confianca": "media",
+        "justificativa": "ambos vocativos informais",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "037",
+      "origem": {
+        "regiao": "goiano",
+        "id": "066",
+        "termo": "TRELA"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "353",
+          "termo": "GAITADA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "media",
+        "justificativa": "trela = risada, gaitada = gargalhada",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "038",
+      "origem": {
+        "regiao": "goiano",
+        "id": "067",
+        "termo": "TREM"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "547",
+          "termo": "NEGOÇA"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "substantivo",
+        "confianca": "alta",
+        "justificativa": "ambos usados genericamente para coisa, objeto",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "039",
+      "origem": {
+        "regiao": "goiano",
+        "id": "068",
+        "termo": "TRUPICAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "795",
+          "termo": "TOPAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam tropeçar",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "040",
+      "origem": {
+        "regiao": "goiano",
+        "id": "069",
+        "termo": "UAI"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "565",
+          "termo": "OXENTE"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "interjeição",
+        "confianca": "alta",
+        "justificativa": "interjeições de surpresa mais icônicas de cada região",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "041",
+      "origem": {
+        "regiao": "goiano",
+        "id": "070",
+        "termo": "VAZAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "023",
+          "termo": "ARRIBAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam ir embora",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    },
+    {
+      "id": "042",
+      "origem": {
+        "regiao": "goiano",
+        "id": "070",
+        "termo": "VAZAR"
+      },
+      "destinos": [
+        {
+          "regiao": "nordestino",
+          "id": "032",
+          "termo": "AZULAR"
+        }
+      ],
+      "metadata_mapeamento": {
+        "tipo": "verbo",
+        "confianca": "alta",
+        "justificativa": "ambos significam dar o fora, ir embora",
+        "validado_por_humano": true,
+        "data_validacao": "2025-01-15"
+      }
+    }
+  ]
+}
