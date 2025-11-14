@@ -1,0 +1,614 @@
+{
+  "regiao": "goiano",
+  "versao": "1.0",
+  "termos": [
+    {
+      "id": "001",
+      "termo": "ALUGAR",
+      "definicao": "Conversa fiada",
+      "categoria": "",
+      "exemplos": [
+        "Cara tava ali me alugando"
+      ],
+      "tags": []
+    },
+    {
+      "id": "002",
+      "termo": "ANÊIM",
+      "definicao": "Ah, não! É o jeitinho do goiano de dizer",
+      "categoria": "",
+      "exemplos": [
+        "anem"
+      ],
+      "tags": []
+    },
+    {
+      "id": "003",
+      "termo": "ARREDAR",
+      "definicao": "Arrastar, tirar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "004",
+      "termo": "AZUCRINAR",
+      "definicao": "Perturbar, encher o saco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "005",
+      "termo": "BACULEJO",
+      "definicao": "Revista policial",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "006",
+      "termo": "BÃO",
+      "definicao": "Tudo bem?",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "007",
+      "termo": "BÃO DEMAIS DA CONTA",
+      "definicao": "Muito bom, excelente. Expressão muito usada por pessoas de mais idade",
+      "categoria": "",
+      "exemplos": [
+        "Isso tá bão demais da conta, sô!"
+      ],
+      "tags": []
+    },
+    {
+      "id": "008",
+      "termo": "BARRACÃO",
+      "definicao": "Casa simples",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "009",
+      "termo": "BAÚ",
+      "definicao": "Ônibus coletivo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "010",
+      "termo": "BUZÚ",
+      "definicao": "Ônibus coletivo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "011",
+      "termo": "CABOCO",
+      "definicao": "Rapaz, cara",
+      "categoria": "",
+      "exemplos": [
+        "Aquele caboco ali"
+      ],
+      "tags": []
+    },
+    {
+      "id": "012",
+      "termo": "CAÇAR",
+      "definicao": "Procurar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "013",
+      "termo": "CARCÁ",
+      "definicao": "Enfiar, colocar",
+      "categoria": "",
+      "exemplos": [
+        "Vou carcá a mão na cara de alguém"
+      ],
+      "tags": []
+    },
+    {
+      "id": "014",
+      "termo": "CATILANGA",
+      "definicao": "Mulher feia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "015",
+      "termo": "CÓRGO",
+      "definicao": "Córrego. Lugares de passeio em Goiás",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "016",
+      "termo": "CORGUIM",
+      "definicao": "Diminutivo de córrego",
+      "categoria": "",
+      "exemplos": [
+        "Vamo tomar um banho ali no corguim?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "017",
+      "termo": "CUSTOSO",
+      "definicao": "Pessoa difícil, sapeca. Também pode ser uma situação complicada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "018",
+      "termo": "DAR RATA",
+      "definicao": "Cometer uma gafe, passar vergonha, pagar mico",
+      "categoria": "",
+      "exemplos": [
+        "Nossa véi, acabei de dar uma rata ali que nem te conto"
+      ],
+      "tags": []
+    },
+    {
+      "id": "019",
+      "termo": "DAR TRELA",
+      "definicao": "Ataque de risos, achar engraçado. Também pode significar dar corda para alguém",
+      "categoria": "",
+      "exemplos": [
+        "A gente tava conversando e eu fiquei dando trela pra ver até onde ia"
+      ],
+      "tags": []
+    },
+    {
+      "id": "020",
+      "termo": "DEMAIS DA CONTA",
+      "definicao": "Muito, muito mesmo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "021",
+      "termo": "DÔ CONTA NÃO",
+      "definicao": "Não consigo, não sei fazer. Também usado quando está sem paciência com alguém ou alguma situação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "022",
+      "termo": "ENCABULADO",
+      "definicao": "Impressionado, ficou impressionado com alguma coisa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "023",
+      "termo": "ESPIA",
+      "definicao": "Olha! É o mesmo que olha.  ou",
+      "categoria": "",
+      "exemplos": [
+        "Espia ali",
+        "Dá uma espiada nisso"
+      ],
+      "tags": []
+    },
+    {
+      "id": "024",
+      "termo": "ESTROVAR",
+      "definicao": "Atrapalhar, incomodar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "025",
+      "termo": "ESTRUPÍCIO",
+      "definicao": "Feio, horrível",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "026",
+      "termo": "FERA",
+      "definicao": "Bom, bonito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "027",
+      "termo": "FERRADO",
+      "definicao": "Encrencado, enrolado, com problemas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "028",
+      "termo": "FÍ",
+      "definicao": "Filho, menino",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "029",
+      "termo": "FIO",
+      "definicao": "Filho, menino",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "030",
+      "termo": "FIA",
+      "definicao": "Filha, menina",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "031",
+      "termo": "FREVO",
+      "definicao": "Festa, multidão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "032",
+      "termo": "FRITO",
+      "definicao": "Encrencado ou pessoa ligada, enérgica, louco, ligadão, maluco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "033",
+      "termo": "GOIANO DO PÉ RACHADO",
+      "definicao": "Natural do estado de Goiás com muito orgulho! Expressão que demonstra orgulho de ser goiano",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "034",
+      "termo": "GRILAR",
+      "definicao": "Ficar bravo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "035",
+      "termo": "LARGA MÃO",
+      "definicao": "Deixa pra lá, esquece a história",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "036",
+      "termo": "LASCADO",
+      "definicao": "Encrencado, enrolado, ferrado com problemas. Fez alguma coisa que não era pra ter feito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "037",
+      "termo": "LATADA",
+      "definicao": "Enrascada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "038",
+      "termo": "MALA",
+      "definicao": "Mau-elemento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "039",
+      "termo": "MASSA",
+      "definicao": "Bom, ótimo, excelente, legal. Quando algo é bom ou legal, então é massa!",
+      "categoria": "",
+      "exemplos": [
+        "Que massa, sô!"
+      ],
+      "tags": []
+    },
+    {
+      "id": "040",
+      "termo": "MOCORONGO",
+      "definicao": "Bobo, pessoa boba, distraída",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "041",
+      "termo": "MOCOZÁ",
+      "definicao": "Esconder",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "042",
+      "termo": "NEGÓCIO",
+      "definicao": "Coisa",
+      "categoria": "",
+      "exemplos": [
+        "Cadê o negócio que eu te pedi?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "043",
+      "termo": "NÓÓÓ",
+      "definicao": "Expressão de surpresa ou impressionamento. Pode ser usada quando você fica sabendo de algo que deu errado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "044",
+      "termo": "NUM DÔ CONTA",
+      "definicao": "Não consigo, não sei fazer. Também usado quando está sem paciência",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "045",
+      "termo": "OU QUÁ",
+      "definicao": "Ou não? Ou o que?",
+      "categoria": "",
+      "exemplos": [
+        "Você vai ou quá?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "046",
+      "termo": "PAIA",
+      "definicao": "Chato, sem graça, ruim",
+      "categoria": "",
+      "exemplos": [
+        "Nossa véi, que paia!"
+      ],
+      "tags": []
+    },
+    {
+      "id": "047",
+      "termo": "PEIA",
+      "definicao": "Surra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "048",
+      "termo": "PELEJAR",
+      "definicao": "Tentar, insistir com alguma coisa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "049",
+      "termo": "PINDAÍBA",
+      "definicao": "Falta de dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "050",
+      "termo": "PINICAR",
+      "definicao": "Coçar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "051",
+      "termo": "PIT DOG",
+      "definicao": "Sanduicheria de rua, geralmente encontrada pelas esquinas. Lugar que vende o podrão (x-salada)",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "052",
+      "termo": "PIZÊRO",
+      "definicao": "Bagunça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "053",
+      "termo": "PREGO",
+      "definicao": "Chato",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "054",
+      "termo": "PRESENÇA",
+      "definicao": "Boa pinta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "055",
+      "termo": "PURGANTE",
+      "definicao": "Chato, enjoado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "056",
+      "termo": "QUANDO É FÉ",
+      "definicao": "De repente, até que. Algo que aconteceu de surpresa",
+      "categoria": "",
+      "exemplos": [
+        "Quando é fé bateram na porta de casa e eu nem tava esperando"
+      ],
+      "tags": []
+    },
+    {
+      "id": "057",
+      "termo": "QUE NEM",
+      "definicao": "Igual, idêntico",
+      "categoria": "",
+      "exemplos": [
+        "Que nem naquele dia que aconteceu isso"
+      ],
+      "tags": []
+    },
+    {
+      "id": "058",
+      "termo": "RANCA",
+      "definicao": "Tira, elimina, tirar",
+      "categoria": "",
+      "exemplos": [
+        "Ranca isso daí, menino"
+      ],
+      "tags": []
+    },
+    {
+      "id": "059",
+      "termo": "RATA",
+      "definicao": "Fora, gafe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "060",
+      "termo": "RENSGA",
+      "definicao": "Admiração, impressionante! Usado quando algo impressionante acontece ou quando você fica sabendo de algo surpreendente",
+      "categoria": "",
+      "exemplos": [
+        "Rensga, sô!"
+      ],
+      "tags": []
+    },
+    {
+      "id": "061",
+      "termo": "RIDICO",
+      "definicao": "Egoísta, pessoa que não se importa com os outros",
+      "categoria": "",
+      "exemplos": [
+        "Tá ridicando comida mesmo?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "062",
+      "termo": "RODEIA",
+      "definicao": "Dar a volta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "063",
+      "termo": "SÔ",
+      "definicao": "Expressão usada em diversas regiões do interior, muito comum em Goiás",
+      "categoria": "",
+      "exemplos": [
+        "Uai, sô, num vi não"
+      ],
+      "tags": []
+    },
+    {
+      "id": "064",
+      "termo": "TÃO TÁ BÃO",
+      "definicao": "Então tá bom. De uma forma mais fácil e ágil",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "065",
+      "termo": "TEM BASE",
+      "definicao": "Pode uma coisa dessas? Usado para uma situação difícil de acreditar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "066",
+      "termo": "TRELA",
+      "definicao": "Risada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "067",
+      "termo": "TREM",
+      "definicao": "Objeto, coisa. É usado para praticamente tudo.  ou",
+      "categoria": "",
+      "exemplos": [
+        "Que trem mais lindo!",
+        "Pega aquele trem ali pra mim"
+      ],
+      "tags": []
+    },
+    {
+      "id": "068",
+      "termo": "TRUPICAR",
+      "definicao": "Tropeçar",
+      "categoria": "",
+      "exemplos": [
+        "Dei uma trupicada ali"
+      ],
+      "tags": []
+    },
+    {
+      "id": "069",
+      "termo": "UAI",
+      "definicao": "Expressão de surpresa ou questionamento",
+      "categoria": "",
+      "exemplos": [
+        "Uai, sô, como assim?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "070",
+      "termo": "VAZAR",
+      "definicao": "Ir embora do lugar",
+      "categoria": "",
+      "exemplos": [
+        "Tô vazando"
+      ],
+      "tags": []
+    }
+  ]
+}

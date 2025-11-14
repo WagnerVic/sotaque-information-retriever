@@ -1,0 +1,6846 @@
+{
+  "regiao": "nordestino",
+  "versao": "1.0",
+  "termos": [
+    {
+      "id": "001",
+      "termo": "ABESTADO",
+      "definicao": "Otário. Tolo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "002",
+      "termo": "ABILOLADO",
+      "definicao": "Doido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "003",
+      "termo": "ABIROBADO",
+      "definicao": "Maluco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "004",
+      "termo": "ABISCOITADO",
+      "definicao": "Maluco, desorientado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "005",
+      "termo": "ABUTICADO",
+      "definicao": "Pessoa espantada, com os olhos vidrados",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "006",
+      "termo": "ACUNHAR",
+      "definicao": "Chegar junto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "007",
+      "termo": "AFEIÇOADO",
+      "definicao": "Pessoa bem aparentada, bonita, arrumada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "008",
+      "termo": "AGONIADO",
+      "definicao": "Aflito, afobado, amargurado, angustiado, apressado, indisposto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "009",
+      "termo": "ALPERCATA",
+      "definicao": "Sandália de couro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "010",
+      "termo": "ALTEAR",
+      "definicao": "Aumentar o volume do som. Subir algo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "011",
+      "termo": "ALUMIAR",
+      "definicao": "Iluminar. Projetar luz sobre algo ou alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "012",
+      "termo": "AMARELO QUEIMADO",
+      "definicao": "Cor laranja",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "013",
+      "termo": "AMARRADO",
+      "definicao": "Mesquinho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "014",
+      "termo": "AMOSTRADO",
+      "definicao": "Quem mostra que tem dinheiro ou poder",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "015",
+      "termo": "APETRECHADA",
+      "definicao": "Dotada de beleza física",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "016",
+      "termo": "APOIS",
+      "definicao": "Expressão de concordância",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "017",
+      "termo": "APOQUENTAR",
+      "definicao": "Aborrecer, azucrinar, chatear",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "018",
+      "termo": "APRUMADO",
+      "definicao": "Arrumado, bem vestido, bonito, de bons modos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "019",
+      "termo": "ARENGA",
+      "definicao": "Briga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "020",
+      "termo": "ARIADO",
+      "definicao": "Desnorteado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "021",
+      "termo": "ARRE EGUA",
+      "definicao": "Interjeição que pode significar qualquer coisa a depender do tom de voz e da ocasião, como alegria ou irritação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "022",
+      "termo": "ARRETADO",
+      "definicao": "Bom, legal, perfeito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "023",
+      "termo": "ARRIBAR",
+      "definicao": "Ir embora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "024",
+      "termo": "ARRUDIAR",
+      "definicao": "Dar a volta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "025",
+      "termo": "ASSUSTADO",
+      "definicao": "Baile caseiro programado pelos jovens na casa de um deles; tertúlia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "026",
+      "termo": "ATAIAR",
+      "definicao": "Atalhar. Ir por um caminho mais curto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "027",
+      "termo": "ATARENTADO",
+      "definicao": "Aperriado, desnorteado, perdido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "028",
+      "termo": "AVALIE",
+      "definicao": "Imagine",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "029",
+      "termo": "AVEXADO",
+      "definicao": "Apressado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "030",
+      "termo": "AZOGADO",
+      "definicao": "Virado na peste, agoniado, brabo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "031",
+      "termo": "AZUADO",
+      "definicao": "Alguém desligado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "032",
+      "termo": "AZULAR",
+      "definicao": "Dar o fora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "033",
+      "termo": "BACURIM",
+      "definicao": "Porco novo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "034",
+      "termo": "BALADEIRA",
+      "definicao": "Estilingue",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "035",
+      "termo": "BALAIO",
+      "definicao": "Cesto feito de cipó ou palha, sem alça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "036",
+      "termo": "BALDEAR",
+      "definicao": "Perturbar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "037",
+      "termo": "BAMBA",
+      "definicao": "Cambaleante. Sem equilíbrio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "038",
+      "termo": "BANANA",
+      "definicao": "Parte do boi conhecida no Sudeste do Brasil como lagarto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "039",
+      "termo": "BANANA-PRATA",
+      "definicao": "Banana-branca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "040",
+      "termo": "BANCA",
+      "definicao": "Aula particular fora do curso regular. Reforço escolar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "041",
+      "termo": "BANDA",
+      "definicao": "Lado, parte lateral, pedaço",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "042",
+      "termo": "BANGÜÊ",
+      "definicao": "Caixa retangular com 4 cabos de madeira para transporte de materiais de construção",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "043",
+      "termo": "BANHO DE ASSEIO",
+      "definicao": "Banho em que a pessoa lava apenas os órgãos genitais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "044",
+      "termo": "BANHO SAPECADO",
+      "definicao": "Banho rápido e incompleto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "045",
+      "termo": "BARNABÉ",
+      "definicao": "Funcionário de prefeitura",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "046",
+      "termo": "BARREADO",
+      "definicao": "Confuso, sem saber o que fazer ou o que dizer",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "047",
+      "termo": "BASCULANTE",
+      "definicao": "Vitrô",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "048",
+      "termo": "BATATA-DO-REINO",
+      "definicao": "Batata",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "049",
+      "termo": "BATENTE",
+      "definicao": "Obstáculo de madeira ou concreto construído no chão para impedir que a água entre pela porta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "050",
+      "termo": "BATORÉ",
+      "definicao": "Baixinho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "051",
+      "termo": "BEBER COM FARINHA",
+      "definicao": "Ingerir bebida alcoólica demais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "052",
+      "termo": "BEIÇO",
+      "definicao": "Lábio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "053",
+      "termo": "BEIJU",
+      "definicao": "Biju. Guloseima feita com massa de mandioca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "054",
+      "termo": "BEM-EMPREGADO",
+      "definicao": "Bem-feito! Frase usada para dizer que o castigo foi merecido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "055",
+      "termo": "BENÇA",
+      "definicao": "Pedido de benção",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "056",
+      "termo": "BERADEIRO",
+      "definicao": "Matuto, Tabaréu",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "057",
+      "termo": "BESTAR",
+      "definicao": "Bobear",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "058",
+      "termo": "BIBOCA",
+      "definicao": "Beco ou lugar estranho. Lugar apertado, escondido, estreito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "059",
+      "termo": "BICA",
+      "definicao": "Calha, canal ou tubo em forma de meia cana para escorrer a água",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "060",
+      "termo": "BICADA",
+      "definicao": "Dose normalmente de cachaça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "061",
+      "termo": "BICO",
+      "definicao": "Chupeta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "062",
+      "termo": "BIGU",
+      "definicao": "Carona, condução gratuita",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "063",
+      "termo": "BILA",
+      "definicao": "Bola de gude",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "064",
+      "termo": "BILOTO",
+      "definicao": "Botão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "065",
+      "termo": "BIQUEIRA",
+      "definicao": "Calha para escorrer a água da chuva",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "066",
+      "termo": "BIQUEIRO",
+      "definicao": "Que come pouco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "067",
+      "termo": "BISNAGA",
+      "definicao": "Pão comprido de forma cilíndrica e com as pontas finas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "068",
+      "termo": "BOCAPIO",
+      "definicao": "Sacola grande feita com palha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "069",
+      "termo": "BOCÓ",
+      "definicao": "Bobo, tolo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "070",
+      "termo": "BODOSO",
+      "definicao": "Bacana, arrumado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "071",
+      "termo": "BOLA DE ASSOPRO",
+      "definicao": "Balão, bexiga. Bola de gás usada em decorações de festas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "072",
+      "termo": "BOLA DE GUDE",
+      "definicao": "Bolinha de vidro usada pelas crianças para brincar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "073",
+      "termo": "BOLACHA DE GOMA",
+      "definicao": "Saquarema. Biscoito, achatado e seco, feito com polvilho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "074",
+      "termo": "BORA",
+      "definicao": "Vamos embora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "075",
+      "termo": "BOTAR",
+      "definicao": "Colocar, pôr",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "076",
+      "termo": "BOTAR BANCA",
+      "definicao": "Considerar-se superior, exibir-se, vangloriar-se",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "077",
+      "termo": "BOTAR CABRESTO",
+      "definicao": "Controlar alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "078",
+      "termo": "BOYZINHA",
+      "definicao": "Moça nova",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "079",
+      "termo": "BREADO",
+      "definicao": "Melado, sujo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "080",
+      "termo": "BRECHAR",
+      "definicao": "Espiar, espionar, espreitar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "081",
+      "termo": "BRECHEIRO",
+      "definicao": "Indivíduo que observa pelo buraco da brecha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "082",
+      "termo": "BRENHA",
+      "definicao": "Lugar longe de difícil acesso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "083",
+      "termo": "BRIBA",
+      "definicao": "Pequena lagartixa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "084",
+      "termo": "BRIDE",
+      "definicao": "Brida, rédea. Ferro colocado na boca do animal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "085",
+      "termo": "BRÔCO",
+      "definicao": "Amalucado, abobalhado, desorientado, esclerosado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "086",
+      "termo": "BROCOIÓ",
+      "definicao": "Pessoa boba, otário, demente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "087",
+      "termo": "BRONQUEIRO",
+      "definicao": "Pessoa que gosta de confusão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "088",
+      "termo": "BRUGUELO",
+      "definicao": "Criança pequena",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "089",
+      "termo": "BUCHA",
+      "definicao": "Comida que alimenta pouco, mas pesa na barriga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "090",
+      "termo": "BUCHADA",
+      "definicao": "Comida feita com intestinos de bode, cabrito, carneiro ou ovelha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "091",
+      "termo": "BUCHO",
+      "definicao": "Barriga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "092",
+      "termo": "BUCHO CHEIO",
+      "definicao": "Barriga cheia de comida ou bebida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "093",
+      "termo": "BULIR",
+      "definicao": "Aborrecer, brincar, caçoar, incomodar. Agitar, mexer, tocar em algo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "094",
+      "termo": "BULIÇOSO",
+      "definicao": "Pessoa que mexe em tudo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "095",
+      "termo": "BUSCA-PÉ",
+      "definicao": "Artefato pirotécnico usado nas festas juninas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "096",
+      "termo": "CABRA",
+      "definicao": "Qualquer Indivíduo. Indivíduo destemido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "097",
+      "termo": "CABRA DA PESTE",
+      "definicao": "Indivíduo destemido, provocador ou valentão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "098",
+      "termo": "CABRA-MACHO",
+      "definicao": "Indivíduo destemido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "099",
+      "termo": "CABUÊTA",
+      "definicao": "Dedo duro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "100",
+      "termo": "CACETE-ARMADO",
+      "definicao": "Bar ou restaurante pequeno com pouco asseio e de baixíssima qualidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "101",
+      "termo": "CACHADO",
+      "definicao": "Cacheado. Cabelo ondulado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "102",
+      "termo": "CACHIMBEIRA",
+      "definicao": "Parteira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "103",
+      "termo": "CAÇOAR",
+      "definicao": "Zombar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "104",
+      "termo": "CAÇUÁ",
+      "definicao": "Cesto grande feito de bambu, cipó ou vime usado no transporte de alimentos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "105",
+      "termo": "CACULO",
+      "definicao": "Prato com comida demais. Algo demasiadamente cheio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "106",
+      "termo": "CACUNDA",
+      "definicao": "Costas, dorso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "107",
+      "termo": "CADEIRAS",
+      "definicao": "Quadris, quartos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "108",
+      "termo": "CAFUÇÚ",
+      "definicao": "Pessoa desajeitada, mal vestida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "109",
+      "termo": "CAFUNDÓS DO JUDAS",
+      "definicao": "Lugar distante",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "110",
+      "termo": "CAIPORA",
+      "definicao": "Quem fuma muito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "111",
+      "termo": "CAIR CACAU",
+      "definicao": "Chover",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "112",
+      "termo": "CAIXÃO",
+      "definicao": "Batente. Peça de madeira onde a porta ou janela se encaixa ao fechar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "113",
+      "termo": "CAJURANA",
+      "definicao": "Homem vestido de mulher em festa pré-carnavalesca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "114",
+      "termo": "CALANGO",
+      "definicao": "Lagarto pequeno, típico do Nordeste",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "115",
+      "termo": "CALÇOLA",
+      "definicao": "Calcinha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "116",
+      "termo": "CALIBRADO",
+      "definicao": "Meio tonto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "117",
+      "termo": "CALIFOM",
+      "definicao": "Sutiã",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "118",
+      "termo": "CALOMBO",
+      "definicao": "Inchaço na pele",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "119",
+      "termo": "CALUNGA",
+      "definicao": "Camundongo. Rato muito pequeno",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "120",
+      "termo": "CAMBADA",
+      "definicao": "Grupo de pessoas desprezíveis",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "121",
+      "termo": "CAMBAIO",
+      "definicao": "Que tem as pernas arqueadas para dentro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "122",
+      "termo": "CAMBITA",
+      "definicao": "Perna fina",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "123",
+      "termo": "CAMBOTA",
+      "definicao": "Pés separados",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "124",
+      "termo": "CAMINHÃO DE FEIRA",
+      "definicao": "Caminhão pau-de-arara",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "125",
+      "termo": "CANECO",
+      "definicao": "Copo pequeno",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "126",
+      "termo": "CANELAU",
+      "definicao": "Gente pobre, plebe rude",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "127",
+      "termo": "CANGA",
+      "definicao": "Peça de madeira que une um grupo de bois para o trabalho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "128",
+      "termo": "CANGALHA",
+      "definicao": "Suporte colocado no lombo dos animais para transporte de carga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "129",
+      "termo": "CANGOTE",
+      "definicao": "Nuca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "130",
+      "termo": "CANGUINHAS",
+      "definicao": "Ávaro, mão-de-vaca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "131",
+      "termo": "CANJICA",
+      "definicao": "Curau. Mingau com grãos pilados de milho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "132",
+      "termo": "CAPIONGO",
+      "definicao": "Tristonho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "133",
+      "termo": "CAPOTE",
+      "definicao": "Casaco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "134",
+      "termo": "CAPUCHO",
+      "definicao": "Sabugo. Espiga de milho sem os grãos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "135",
+      "termo": "CARÃO",
+      "definicao": "Bronca, repreensão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "136",
+      "termo": "CARECER",
+      "definicao": "Necessitar, precisar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "137",
+      "termo": "CARITÓ",
+      "definicao": "Solteirona. Mulher que envelhece sem conseguir casar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "138",
+      "termo": "CARNE MOQUEADA",
+      "definicao": "Carne defumada e salgada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "139",
+      "termo": "CARNE-DE-SOL",
+      "definicao": "Carne de vaca cortada em tiras, levemente salgada e seca ao sol",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "140",
+      "termo": "CARNE-SECA",
+      "definicao": "Charque, jabá. Carne de vaca salgada e seca ao sol",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "141",
+      "termo": "CARRADA",
+      "definicao": "Grande quantidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "142",
+      "termo": "CARRAPICHO",
+      "definicao": "Pão doce coberto com pequenos pedaços de coco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "143",
+      "termo": "CARREGADO",
+      "definicao": "Pessoa complicada ou comida de difícil digestão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "144",
+      "termo": "CARREIRA",
+      "definicao": "Correria, corrida veloz. Fila, fileira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "145",
+      "termo": "CARROCEIRO",
+      "definicao": "Condutor de carroça puxada por cavalos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "146",
+      "termo": "CARTA",
+      "definicao": "Habilitação. Carteira Nacional de Habilitação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "147",
+      "termo": "CARURU",
+      "definicao": "Creme ou pasta feita com quiabo, camarão, castanha, leite de coco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "148",
+      "termo": "CASA-DA-PESTE",
+      "definicao": "Lugar afastado, distante, de acesso difícil",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "149",
+      "termo": "CASA-DE-ANDAR",
+      "definicao": "Sobrado. Casa de dois ou mais pavimentos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "150",
+      "termo": "CASADINHO",
+      "definicao": "Biscoito pequeno recheado com goiabada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "151",
+      "termo": "CASCUDO",
+      "definicao": "Tapa na cabeça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "152",
+      "termo": "CATABÍ",
+      "definicao": "Buraco na estrada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "153",
+      "termo": "CATENGA",
+      "definicao": "Lagartixa escura",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "154",
+      "termo": "CATOTA",
+      "definicao": "Meleca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "155",
+      "termo": "CAVACO-CHINÊS",
+      "definicao": "Massa seca em forma de cilindro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "156",
+      "termo": "CAVILAÇÃO",
+      "definicao": "Dengo; chorão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "157",
+      "termo": "CAVOUCAR",
+      "definicao": "Cavar, escavar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "158",
+      "termo": "CERCAR LOURENÇO",
+      "definicao": "Arrudiar, não ir direto ao assunto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "159",
+      "termo": "CEROTO",
+      "definicao": "Sujeira preta na pele devido a falta de banho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "160",
+      "termo": "CHÁ-DE-BURRO",
+      "definicao": "Canjica. Mungunzá. Mingau de milho branco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "161",
+      "termo": "CHAPA",
+      "definicao": "Radiografia; dentadura",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "162",
+      "termo": "CHAPARIA",
+      "definicao": "Funilaria, lanternagem",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "163",
+      "termo": "CHAVE",
+      "definicao": "Entrada, sinal. Primeiro pagamento na compra de um imóvel",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "164",
+      "termo": "CHEGA CHEGA",
+      "definicao": "Venha rapidamente! Ajude-me!",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "165",
+      "termo": "CHEGANÇA",
+      "definicao": "Dança que representa a luta travada pelos cristãos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "166",
+      "termo": "CHEIRADA",
+      "definicao": "Quando o jogador não acerta a bola; furada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "167",
+      "termo": "CHINFRIM",
+      "definicao": "Vagabundo, sem valor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "168",
+      "termo": "CHIRINGAR",
+      "definicao": "Esguichar água ou outro líquido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "169",
+      "termo": "CHOPARIA",
+      "definicao": "Choperia. Local onde se serve chope",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "170",
+      "termo": "CHUCHAR",
+      "definicao": "Cutucar, pulsar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "171",
+      "termo": "CHULIPA",
+      "definicao": "Tapa na orelha com um dedo no sentido vertical",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "172",
+      "termo": "CHUMBADO",
+      "definicao": "Bêbado, doente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "173",
+      "termo": "CHUPETA",
+      "definicao": "Menino chorão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "174",
+      "termo": "CHUVA DE PEDRA",
+      "definicao": "Chuva de granizo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "175",
+      "termo": "CHUVINHA",
+      "definicao": "Chuva de prata. Chuva pirotécnica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "176",
+      "termo": "CIENTÍFICO",
+      "definicao": "Colegial. Ensino Médio. Segundo Grau",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "177",
+      "termo": "CISTERNA",
+      "definicao": "Reservatório de água das chuvas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "178",
+      "termo": "COBRINHA",
+      "definicao": "Um tipo de artefato pirotécnico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "179",
+      "termo": "COCADA-DE-AMENDOIM",
+      "definicao": "Pé de moleque. Doce duro, feito com açúcar e amendoim torrado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "180",
+      "termo": "COCÓ",
+      "definicao": "Tocaia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "181",
+      "termo": "COCOREU",
+      "definicao": "Confusão, rolo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "182",
+      "termo": "COCOROTE",
+      "definicao": "Tabefe, cascudo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "183",
+      "termo": "COITÉ",
+      "definicao": "Cabaça. Cuia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "184",
+      "termo": "COITEIRO",
+      "definicao": "Aquele que protege ou esconde criminosos ou namorados",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "185",
+      "termo": "COMBINADO",
+      "definicao": "Em parceria",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "186",
+      "termo": "COMBROGÓ",
+      "definicao": "Cobogó. Elemento vazado de cerâmica usado na construção",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "187",
+      "termo": "COMER ÁGUA",
+      "definicao": "Tomar cachaça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "188",
+      "termo": "CONCHO",
+      "definicao": "Confiante em si, vaidoso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "189",
+      "termo": "CORDÃO CHEIROSO",
+      "definicao": "Fio de barbante impregnado com um produto que exala cheiro desagradável",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "190",
+      "termo": "CORRALINDA",
+      "definicao": "Coisa linda, pessoa bonita",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "191",
+      "termo": "CORRER FROUXO",
+      "definicao": "Ter em abundância",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "192",
+      "termo": "CORRIDO",
+      "definicao": "Apressado, expulso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "193",
+      "termo": "CORTINADO",
+      "definicao": "Mosquiteiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "194",
+      "termo": "CORUJA",
+      "definicao": "Pipa, papagaio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "195",
+      "termo": "COTÔCO",
+      "definicao": "Pedaço, ponta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "196",
+      "termo": "CRICRI",
+      "definicao": "Chato, Insistente, Pentelho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "197",
+      "termo": "CRUZETA",
+      "definicao": "Cabide para camisas e calças",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "198",
+      "termo": "CUBAR",
+      "definicao": "Olhar demais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "199",
+      "termo": "CUCURUTO",
+      "definicao": "Topo da cabeça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "200",
+      "termo": "CUIA",
+      "definicao": "Cabaça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "201",
+      "termo": "CUMÉ",
+      "definicao": "Como é?",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "202",
+      "termo": "CUMEEIRA",
+      "definicao": "Telha em forma de meia cana usada nos telhados",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "203",
+      "termo": "CUNHÃO",
+      "definicao": "Corajoso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "204",
+      "termo": "CURURU",
+      "definicao": "Sapo grande",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "205",
+      "termo": "CUSTAR",
+      "definicao": "Demorar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "206",
+      "termo": "CUSTOSO",
+      "definicao": "Algo demorado. Criança manhosa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "207",
+      "termo": "DANAÇÃO",
+      "definicao": "Confusão, pressa, trapalhada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "208",
+      "termo": "DAR CHABU",
+      "definicao": "Dar errado, falhar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "209",
+      "termo": "DAR FÉ DE",
+      "definicao": "Perceber",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "210",
+      "termo": "DAR FIM",
+      "definicao": "Gastar, consumir. Acabar, concluir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "211",
+      "termo": "DAR GASTO",
+      "definicao": "Consumir, usar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "212",
+      "termo": "DAR GOSTO",
+      "definicao": "Dar prazer, ou satisfação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "213",
+      "termo": "DAR NA FRAQUEZA",
+      "definicao": "Sentir fraqueza ou moleza",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "214",
+      "termo": "DAR O GRAU",
+      "definicao": "Caprichar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "215",
+      "termo": "DAR O PREGO",
+      "definicao": "Enguiçar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "216",
+      "termo": "DAR PARTE DE",
+      "definicao": "Delatar. Denunciar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "217",
+      "termo": "DAR TRANCO",
+      "definicao": "Dar bronca. Repreender",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "218",
+      "termo": "DAR UM AGRADO",
+      "definicao": "Dar uma gorjeta ou uma lembrança",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "219",
+      "termo": "DAR UM CARÃO",
+      "definicao": "Dar uma bronca. Repreender",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "220",
+      "termo": "DAR VENCIMENTO A",
+      "definicao": "Dar conta do pedido ou serviço",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "221",
+      "termo": "DE BARRIGA",
+      "definicao": "Grávida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "222",
+      "termo": "DE BELEZA",
+      "definicao": "De graça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "223",
+      "termo": "DE HOJE",
+      "definicao": "Faz tempo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "224",
+      "termo": "DE HOJE A OITO",
+      "definicao": "Daqui a uma semana",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "225",
+      "termo": "DE HOJE A QUINZE",
+      "definicao": "Daqui a quinze dias",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "226",
+      "termo": "DE PRIMEIRO",
+      "definicao": "Antes, antigamente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "227",
+      "termo": "DE VEZ",
+      "definicao": "Fruto em estado ideal para ser colhido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "228",
+      "termo": "DEBOCHAR",
+      "definicao": "Desprezar, menosprezar, zombar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "229",
+      "termo": "DEIXA DE PANTIN",
+      "definicao": "Deixa de frescura",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "230",
+      "termo": "DEMENTE",
+      "definicao": "Indivíduo lento, lerdo, vagaroso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "231",
+      "termo": "DERNA",
+      "definicao": "Desde",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "232",
+      "termo": "DERRADEIRO",
+      "definicao": "Último",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "233",
+      "termo": "DESARNAR",
+      "definicao": "Desasnar. Aprender algo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "234",
+      "termo": "DESCABRIADO",
+      "definicao": "Desconfiado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "235",
+      "termo": "DESCORADO",
+      "definicao": "Amarelo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "236",
+      "termo": "DESEMBESTADO",
+      "definicao": "Sem rumo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "237",
+      "termo": "DESMANTELAR",
+      "definicao": "Arruinar, desarranjar, desorganizar, estragar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "238",
+      "termo": "DESPAMPARAR",
+      "definicao": "Desgovernar. Perder o controle",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "239",
+      "termo": "DESTRAMBELHADO",
+      "definicao": "Atrapalhado, desajeitado, desarrumado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "240",
+      "termo": "DEU FÉ",
+      "definicao": "Prestou atenção",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "241",
+      "termo": "DEVER",
+      "definicao": "Lição de casa. Tarefa escolar feita em casa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "242",
+      "termo": "DIA DOS ANOS",
+      "definicao": "Data do aniversário",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "243",
+      "termo": "DIABEISSO",
+      "definicao": "Que diabo é isso! Expressão de espanto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "244",
+      "termo": "DIACHO",
+      "definicao": "Diabo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "245",
+      "termo": "DISTRENADO",
+      "definicao": "Sem graça. Sem preparo, inexperiente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "246",
+      "termo": "DOR-DE-FACÃO",
+      "definicao": "Dor pontiaguda e forte na altura do baço",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "247",
+      "termo": "DOR-DE-MULHER",
+      "definicao": "Cólica menstrual",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "248",
+      "termo": "DOZE HORAS",
+      "definicao": "Meio-dia ou meia-noite",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "249",
+      "termo": "EITA",
+      "definicao": "Eta. Palavra usada para expressar admiração, alegria, espanto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "250",
+      "termo": "EM VISTA",
+      "definicao": "Diante",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "251",
+      "termo": "EMBOLÉU",
+      "definicao": "À toa, desprezado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "252",
+      "termo": "EMBUCHADA",
+      "definicao": "Pessoa aborrecida ou com raiva. Mulher grávida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "253",
+      "termo": "EMPANZINADO",
+      "definicao": "Empanturrado. Com o estômago cheio de comida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "254",
+      "termo": "EMPARELHADO",
+      "definicao": "Ao lado de. Lado a lado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "255",
+      "termo": "EMPATAR",
+      "definicao": "Atrapalhar, dificultar, perturbar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "256",
+      "termo": "EMPENCADO",
+      "definicao": "Acompanhado de um monte de gente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "257",
+      "termo": "EMPERIQUITADO",
+      "definicao": "Enfeitado demais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "258",
+      "termo": "EMPESTEAR",
+      "definicao": "Deixar um cheiro forte por onde passa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "259",
+      "termo": "EMPOMBAR",
+      "definicao": "Reticente, Empacar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "260",
+      "termo": "EMPRENHAR",
+      "definicao": "Engravidar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "261",
+      "termo": "ENCAFIFAR",
+      "definicao": "Desconfiar. Ficar intrigado ou pensativo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "262",
+      "termo": "ENCANDEAR",
+      "definicao": "Brilhar, ofuscar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "263",
+      "termo": "ENCANGADO",
+      "definicao": "Indivíduo que anda sempre junto com outro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "264",
+      "termo": "ENCANGAR GRILO",
+      "definicao": "Ócio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "265",
+      "termo": "ENCARCAR",
+      "definicao": "Encalcar, calcar, apertar, comprimir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "266",
+      "termo": "ENCARDIR",
+      "definicao": "Sujar muito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "267",
+      "termo": "ENCARNADO",
+      "definicao": "Cor vermelha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "268",
+      "termo": "ENCASQUETAR",
+      "definicao": "Implicar, Peitar, Cismar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "269",
+      "termo": "ENCOSTADO",
+      "definicao": "Fora de atividade, licenciado. Preguiçoso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "270",
+      "termo": "ENCRUADO",
+      "definicao": "Que fica muito tempo sem ter relações. Difícil de sair",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "271",
+      "termo": "ENDIREITAR",
+      "definicao": "Acertar, arrumar, consertar, corrigir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "272",
+      "termo": "ENFADADO",
+      "definicao": "Cansado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "273",
+      "termo": "ENGABELAR",
+      "definicao": "Enganar, iludir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "274",
+      "termo": "ENGEAR",
+      "definicao": "Engelhar, enrugar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "275",
+      "termo": "ENGOMAR",
+      "definicao": "Passar roupa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "276",
+      "termo": "ENGROSSANTE",
+      "definicao": "Mingau servido em mamadeira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "277",
+      "termo": "ENGUIAR",
+      "definicao": "Sentir ânsia, enjôo, náuseas. Vomitar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "278",
+      "termo": "ENJEITAR",
+      "definicao": "Abandonar, desprezar, recusar, rejeitar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "279",
+      "termo": "ENRICAR",
+      "definicao": "Enriquecer",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "280",
+      "termo": "ENTERTELA",
+      "definicao": "Entretela. Pano enfiado entre o forro e o tecido de uma roupa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "281",
+      "termo": "ENTOJADO",
+      "definicao": "Farto de tanto comer",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "282",
+      "termo": "ENTOJAR",
+      "definicao": "Enjoar. Sentir enjôo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "283",
+      "termo": "ENTOJO",
+      "definicao": "Enjôo de mulher grávida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "284",
+      "termo": "ENTREVADO",
+      "definicao": "Paralisado, paralítico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "285",
+      "termo": "ENTRONCHADO",
+      "definicao": "Torto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "286",
+      "termo": "ENTRONCHAR",
+      "definicao": "Desalinhar, entortar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "287",
+      "termo": "ENTROUXADO",
+      "definicao": "Amontoado, bagunçado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "288",
+      "termo": "ENTUFADO",
+      "definicao": "Amuado, emburrado, zangado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "289",
+      "termo": "ENVERGAR",
+      "definicao": "Curvar, vergar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "290",
+      "termo": "ENXERIDO",
+      "definicao": "Atrevido, intrometido, metido, ousado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "291",
+      "termo": "ERRADO",
+      "definicao": "Encabulado, envergonhado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "292",
+      "termo": "ESBREGUE",
+      "definicao": "Bronca, repreensão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "293",
+      "termo": "ESCALDA-PÉS",
+      "definicao": "Banho medicinal que se dá aos pés com água quente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "294",
+      "termo": "ESCANCARAR",
+      "definicao": "Exibir, mostrar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "295",
+      "termo": "ESCANGALHAR",
+      "definicao": "Arruinar, bagunçar, estragar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "296",
+      "termo": "ESCAPULIR",
+      "definicao": "Escapar, fugir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "297",
+      "termo": "ESFARRAPADO",
+      "definicao": "Mal vestido. Que tem a roupa em farrapos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "298",
+      "termo": "ESGARÇAR",
+      "definicao": "Abrir, desfiar o tecido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "299",
+      "termo": "ESGOELAR",
+      "definicao": "Gritar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "300",
+      "termo": "ESMOLAMBADO",
+      "definicao": "Mal vestido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "301",
+      "termo": "ESMOLER",
+      "definicao": "Mendigo, pedinte",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "302",
+      "termo": "ESPADA",
+      "definicao": "Artefato pirotécnico usado nas festas juninas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "303",
+      "termo": "ESPARRELA",
+      "definicao": "Enganação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "304",
+      "termo": "ESPEVITADO",
+      "definicao": "Ágil, esperto, inquieto, malandro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "305",
+      "termo": "ESPIAR",
+      "definicao": "Observar, olhar, ver, verificar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "306",
+      "termo": "ESPINHELA CAÍDA",
+      "definicao": "Dor nos ossos peitorais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "307",
+      "termo": "ESPIRITADO",
+      "definicao": "Escandaloso. Extrovertido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "308",
+      "termo": "ESQUENTE",
+      "definicao": "Moletom, malha de ginástica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "309",
+      "termo": "ESTILAR",
+      "definicao": "Escorrer líquido do nariz",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "310",
+      "termo": "ESTRIBADO",
+      "definicao": "Cheio de dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "311",
+      "termo": "ESTROVENGA",
+      "definicao": "Um tipo de foice pequena de dois gumes",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "312",
+      "termo": "ESTUPORADO",
+      "definicao": "Estragado, gasto, em mal estado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "313",
+      "termo": "ESTUPORAR",
+      "definicao": "Consumir ou gastar muito. Desperdiçar dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "314",
+      "termo": "ETA-PEGA",
+      "definicao": "Expressão usada quando a pessoa se espanta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "315",
+      "termo": "FALAR MAIS QUE A PRETA DO LEITE",
+      "definicao": "Falar muito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "316",
+      "termo": "FARDA",
+      "definicao": "Uniforme escolar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "317",
+      "termo": "FARINHA-DO-REINO",
+      "definicao": "Farinha de trigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "318",
+      "termo": "FASTIO",
+      "definicao": "Falta de apetite",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "319",
+      "termo": "FAZER ESPÍRITO",
+      "definicao": "Fazer escândalo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "320",
+      "termo": "FAZER HORA COM A CARA",
+      "definicao": "Fazer gozação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "321",
+      "termo": "FAZER MERCADINHO",
+      "definicao": "Fazer compras no supermercado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "322",
+      "termo": "FAZER O GOSTO",
+      "definicao": "Agradar. Fazer a vontade de alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "323",
+      "termo": "FÊ",
+      "definicao": "Letra F",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "324",
+      "termo": "FECHICLER",
+      "definicao": "Zíper",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "325",
+      "termo": "FEIJÃO-DE-CORDA",
+      "definicao": "Feijão-fradinho. Feijão verde em vagem",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "326",
+      "termo": "FEIRA DE SULANCA",
+      "definicao": "Feira de artigos baratos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "327",
+      "termo": "FEIÚRA",
+      "definicao": "Ato reprovado, erro, indignidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "328",
+      "termo": "FICAR MAL",
+      "definicao": "Ficar de mal. Cortar as relações de amizade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "329",
+      "termo": "FICHINHA",
+      "definicao": "Chapinha, tampinha. Tampa metálica de garrafa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "330",
+      "termo": "FINDAR",
+      "definicao": "Acabar, concluir, terminar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "331",
+      "termo": "FITA GOMADA",
+      "definicao": "Fita adesiva",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "332",
+      "termo": "FITEIRO",
+      "definicao": "Quiosque, banca de revista",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "333",
+      "termo": "FOLÓ",
+      "definicao": "Folote, frouxo, folgado, largo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "334",
+      "termo": "FONICE",
+      "definicao": "Avareza",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "335",
+      "termo": "FONO",
+      "definicao": "Ávaro, pão-duro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "336",
+      "termo": "FÔRMA",
+      "definicao": "Recipiente feito de barro para armazenar água; Pote",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "337",
+      "termo": "FORROBODÓ",
+      "definicao": "Confusão, algazarra, bagunça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "338",
+      "termo": "FRANGOTE",
+      "definicao": "Adolescente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "339",
+      "termo": "FREGE-MOSCAS",
+      "definicao": "Bar ou restaurante pequeno com pouco asseio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "340",
+      "termo": "FRESCAR",
+      "definicao": "Fazer uma brincadeira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "341",
+      "termo": "FRISO",
+      "definicao": "Grampo de cabelo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "342",
+      "termo": "FRIVIÃO",
+      "definicao": "Inquieto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "343",
+      "termo": "FRÔXO",
+      "definicao": "Medroso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "344",
+      "termo": "FULERAGE",
+      "definicao": "Coisa sem valor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "345",
+      "termo": "FULERO",
+      "definicao": "Não cumpre compromisso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "346",
+      "termo": "FUMBAMBENTO",
+      "definicao": "Desbotado. Sem cor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "347",
+      "termo": "FUNDURA",
+      "definicao": "Profundidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "348",
+      "termo": "FUTUCAR",
+      "definicao": "Cutucar, mexer. Tocar com o dedo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "349",
+      "termo": "FUVIAR",
+      "definicao": "Fervilhar, zumbir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "350",
+      "termo": "GABIRU",
+      "definicao": "Rato escuro e grande. Aproveitador, espertalhão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "351",
+      "termo": "GAIA",
+      "definicao": "Chifre",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "352",
+      "termo": "GAIATO",
+      "definicao": "Engraçado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "353",
+      "termo": "GAITADA",
+      "definicao": "Gargalhada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "354",
+      "termo": "GAITAR",
+      "definicao": "Gargalhar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "355",
+      "termo": "GAITOSO",
+      "definicao": "Aquele que faz os outros rirem",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "356",
+      "termo": "GALALAU",
+      "definicao": "Homem alto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "357",
+      "termo": "GALEGO",
+      "definicao": "Loiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "358",
+      "termo": "GALETO",
+      "definicao": "Frango",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "359",
+      "termo": "GALINHA DE CAPOEIRA",
+      "definicao": "Galinha caipira. Galinha criada em casa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "360",
+      "termo": "GALINHOTA",
+      "definicao": "Carrinho de mão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "361",
+      "termo": "GALO",
+      "definicao": "Indivíduo com orgasmo rápido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "362",
+      "termo": "GARAPA",
+      "definicao": "Água com açúcar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "363",
+      "termo": "GARAPEIRO",
+      "definicao": "Preguiçoso, Pessoa que se aproveita dos outros",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "364",
+      "termo": "GASGUITA",
+      "definicao": "Pessoa que fala muito alto ou grita",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "365",
+      "termo": "GASTURA",
+      "definicao": "Sensação desagradável, aflição, desconforto, impaciência",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "366",
+      "termo": "GATO",
+      "definicao": "Instalação clandestina de eletricidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "367",
+      "termo": "GATO DE HOTEL",
+      "definicao": "Diz-se das pessoas que comem todo o que aparecer",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "368",
+      "termo": "GAZEAR",
+      "definicao": "Faltar à aula ou a uma obrigação para passear",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "369",
+      "termo": "GELADINHO",
+      "definicao": "Sorvete caseiro embalado em saco plástico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "370",
+      "termo": "GEROZ",
+      "definicao": "Algeroz. Junção entre o telhado e uma parede mais alta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "371",
+      "termo": "GIGOLETE",
+      "definicao": "Passadeira, diadema, arco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "372",
+      "termo": "GOELA",
+      "definicao": "Garganta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "373",
+      "termo": "GOGA",
+      "definicao": "Deboche",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "374",
+      "termo": "GOGAR",
+      "definicao": "Debochar de alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "375",
+      "termo": "GOGO",
+      "definicao": "Escarro. Gosma",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "376",
+      "termo": "GOGÓ",
+      "definicao": "Engrossante. Mingau servido em mamadeira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "377",
+      "termo": "GOGUENTO",
+      "definicao": "Que expele escarro, gosma",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "378",
+      "termo": "GOIA",
+      "definicao": "Fim do cigarro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "379",
+      "termo": "GOMA",
+      "definicao": "Cola caseira feita com água, farinha de trigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "380",
+      "termo": "GORAR",
+      "definicao": "Estragar a cerveja ou o ovo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "381",
+      "termo": "GORÉ",
+      "definicao": "Um tipo de caranguejo miúdo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "382",
+      "termo": "GORGOMILO",
+      "definicao": "Garganta, goela",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "383",
+      "termo": "GOSTOSÃO",
+      "definicao": "Ônibus, denominação antiga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "384",
+      "termo": "GRAXEIRA",
+      "definicao": "Denominação pejorativa de empregada doméstica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "385",
+      "termo": "GRELADO",
+      "definicao": "Concentrado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "386",
+      "termo": "GRETEIRO",
+      "definicao": "Indivíduo que observa pelo buraco da brecha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "387",
+      "termo": "GRIZMELA",
+      "definicao": "Magra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "388",
+      "termo": "GRUDE",
+      "definicao": "Sujeira; porcaria",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "389",
+      "termo": "GUAIAMUM",
+      "definicao": "Espécie de caranguejo de cor azul",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "390",
+      "termo": "GUARIBADA",
+      "definicao": "Dar uma caprichada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "391",
+      "termo": "GUÊ",
+      "definicao": "Letra G",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "392",
+      "termo": "GUERREIRO",
+      "definicao": "Manifestação folclórica que conta uma história de amor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "393",
+      "termo": "HI-FI",
+      "definicao": "Música mecânica, proveniente de disco ou fita",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "394",
+      "termo": "IAPÔE",
+      "definicao": "É mesmo?",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "395",
+      "termo": "INCOMODADA",
+      "definicao": "Menstruada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "396",
+      "termo": "INGEMBRADO",
+      "definicao": "Torto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "397",
+      "termo": "INHACA",
+      "definicao": "Mal cheiro do sovaco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "398",
+      "termo": "INTEIRAR",
+      "definicao": "Completar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "399",
+      "termo": "INVOCADO",
+      "definicao": "Com raiva",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "400",
+      "termo": "ISPILICUTE",
+      "definicao": "Do inglês She's pretty cute. Engraçadinha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "401",
+      "termo": "ISPRITADO",
+      "definicao": "Enfurecido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "402",
+      "termo": "ISTRIPULIA",
+      "definicao": "Travessura",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "403",
+      "termo": "ISTRUIR",
+      "definicao": "Desperdiçar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "404",
+      "termo": "JABÁ",
+      "definicao": "Charque. Carne-seca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "405",
+      "termo": "JABIRACA",
+      "definicao": "Lenço usado no pescoço",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "406",
+      "termo": "JACÓ",
+      "definicao": "Pão francês",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "407",
+      "termo": "JANTE",
+      "definicao": "Roda metálica que fica no centro dos pneus",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "408",
+      "termo": "JERERÉ",
+      "definicao": "Rede em forma de cone para capturar siris",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "409",
+      "termo": "JERIMUM",
+      "definicao": "Abóbora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "410",
+      "termo": "JI",
+      "definicao": "Letra J",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "411",
+      "termo": "JUNIR",
+      "definicao": "Arremessar, jogar com a mão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "412",
+      "termo": "LÁ NO CALCANHAR DO JUDA",
+      "definicao": "Bem longe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "413",
+      "termo": "LABROCHEIRA",
+      "definicao": "Sem requinte",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "414",
+      "termo": "LACHADO",
+      "definicao": "Partido, trincado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "415",
+      "termo": "LACHAR",
+      "definicao": "Lascar, rachar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "416",
+      "termo": "LAMBEDOR",
+      "definicao": "Xarope caseiro feito com açúcar queimado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "417",
+      "termo": "LAMBRETA",
+      "definicao": "Crachá de identificação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "418",
+      "termo": "LAMINHA",
+      "definicao": "Parte interna do coco verde",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "419",
+      "termo": "LANÇAR",
+      "definicao": "Vomitar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "420",
+      "termo": "LÂNDRIA",
+      "definicao": "Caroço no corpo. Íngua",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "421",
+      "termo": "LANGANHENTO",
+      "definicao": "Viscoso, visguento, mole, grudento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "422",
+      "termo": "LANHO",
+      "definicao": "Viscoso, visguento, mole",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "423",
+      "termo": "LANHAR",
+      "definicao": "Arranhar. Cortar superficialmente o corpo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "424",
+      "termo": "LANTERNAGEM",
+      "definicao": "Funilaria. Conserto na carroceria do veículo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "425",
+      "termo": "LAPA",
+      "definicao": "Algo grande. Pedaço grande",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "426",
+      "termo": "LAPADA",
+      "definicao": "Bofetada, chicotada. De uma vez",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "427",
+      "termo": "LARANJA-DE-UMBIGO",
+      "definicao": "Laranja-da-baia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "428",
+      "termo": "LARGADO",
+      "definicao": "Abandonado, desquitado, divorciado, separado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "429",
+      "termo": "LASCADO",
+      "definicao": "Cheio de problemas, em má situação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "430",
+      "termo": "LASCAR",
+      "definicao": "Danificar. Prejudicar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "431",
+      "termo": "LASQUEIRA",
+      "definicao": "Confusão, encrenca, estrago",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "432",
+      "termo": "LASTRO",
+      "definicao": "Estrado. Grade de madeira que sustenta o colchão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "433",
+      "termo": "LATEJAR",
+      "definicao": "Palpitar, pulsar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "434",
+      "termo": "LATOMIA",
+      "definicao": "Barulho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "435",
+      "termo": "LATRINA",
+      "definicao": "Privada, vaso sanitário",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "436",
+      "termo": "LAURÇA",
+      "definicao": "Pessoa feia e vestida de forma enfeitada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "437",
+      "termo": "LAVANDEIRA",
+      "definicao": "Um tipo de pomba",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "438",
+      "termo": "LAVANDERIA",
+      "definicao": "Tanque. Reservatório de cimento usado para lavar roupa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "439",
+      "termo": "LÊ",
+      "definicao": "Letra L",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "440",
+      "termo": "LÉGUA",
+      "definicao": "Antiga medida de distância. Tem de 6.000 a 6.600 metros",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "441",
+      "termo": "LEITE DE GADO",
+      "definicao": "Leite de vaca. Leite não industrializado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "442",
+      "termo": "LENGA LENGA",
+      "definicao": "Insistência",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "443",
+      "termo": "LERDO",
+      "definicao": "Alguém desligado. Lento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "444",
+      "termo": "LERIADO",
+      "definicao": "Conversa fiada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "445",
+      "termo": "LESEIRA",
+      "definicao": "Falta de ânimo, moleza, preguiça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "446",
+      "termo": "LESO",
+      "definicao": "Bobo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "447",
+      "termo": "LETRECA",
+      "definicao": "Cafona",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "448",
+      "termo": "LEVAR UM CUSCUZ",
+      "definicao": "Levar um fora. Ouvir um não como resposta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "449",
+      "termo": "LIGEIRINHO",
+      "definicao": "Microônibus mais confortável e rápido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "450",
+      "termo": "LIGEIRO",
+      "definicao": "Ágil, rápido, veloz. Às pressas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "451",
+      "termo": "LIMALHA",
+      "definicao": "Um tipo de busca-pé",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "452",
+      "termo": "LISO",
+      "definicao": "Pessoa sem dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "453",
+      "termo": "LONJURA",
+      "definicao": "Grande distância",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "454",
+      "termo": "MACACÃO",
+      "definicao": "Macaco, amarelinha. Brincadeira infantil",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "455",
+      "termo": "MACAXEIRA",
+      "definicao": "Mandioca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "456",
+      "termo": "MACHO REI",
+      "definicao": "Cara, amigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "457",
+      "termo": "MACHUCAR",
+      "definicao": "Amassar, esmagar ou triturar alimento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "458",
+      "termo": "MAGOAR",
+      "definicao": "Machucar, ferir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "459",
+      "termo": "MAGOTE",
+      "definicao": "Bando, grupo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "460",
+      "termo": "MAINHA",
+      "definicao": "Mãe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "461",
+      "termo": "MAIS",
+      "definicao": "Com",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "462",
+      "termo": "MAIS EU",
+      "definicao": "Comigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "463",
+      "termo": "MALAMANHADO",
+      "definicao": "Mal vestido, desajeitado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "464",
+      "termo": "MALCASADO",
+      "definicao": "Um tipo de biju mais consistente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "465",
+      "termo": "MALDAR",
+      "definicao": "Interpretar no mau sentido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "466",
+      "termo": "MALETROSO",
+      "definicao": "Indivíduo que não se veste bem",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "467",
+      "termo": "MALINAR",
+      "definicao": "Fazer travessuras, traquinagens",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "468",
+      "termo": "MALINO",
+      "definicao": "Travesso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "469",
+      "termo": "MALUVIDO",
+      "definicao": "Irresponsável",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "470",
+      "termo": "MANDIBA",
+      "definicao": "Caule da planta mandioca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "471",
+      "termo": "MANGANGÃO",
+      "definicao": "Chefe; Manda chuva",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "472",
+      "termo": "MANGAR",
+      "definicao": "Caçoar, enganar, gozar, iludir, zombar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "473",
+      "termo": "MANGOTE",
+      "definicao": "Engate, mangueira curta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "474",
+      "termo": "MANGUÁ",
+      "definicao": "Mangual. Correia para açoitar animais",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "475",
+      "termo": "MANGUAÇA",
+      "definicao": "Cachaça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "476",
+      "termo": "MANIÇOBA",
+      "definicao": "Folha da planta mandioca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "477",
+      "termo": "MANJA",
+      "definicao": "Brincadeira também conhecida como esconde-esconde",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "478",
+      "termo": "MANJELÃO",
+      "definicao": "Jambolão. Fruta comestível",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "479",
+      "termo": "MANOBRAR",
+      "definicao": "Influenciar ou mandar em alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "480",
+      "termo": "MANTEIGA DE GARRAFA",
+      "definicao": "Manteiga líquida feita de forma artesanal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "481",
+      "termo": "MANUÊ",
+      "definicao": "Manauê. Bolo feito com milho verde e coco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "482",
+      "termo": "MARCHANTE",
+      "definicao": "Açougueiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "483",
+      "termo": "MAREADO",
+      "definicao": "Esquecido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "484",
+      "termo": "MARINETE",
+      "definicao": "Denominação antiga para ônibus",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "485",
+      "termo": "MARIOLA",
+      "definicao": "Bananada industrializada vendida em embalagem transparente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "486",
+      "termo": "MARISCOMBONA",
+      "definicao": "Cambalhota",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "487",
+      "termo": "MARMOTA",
+      "definicao": "Coisa estranha; pessoa desajeitada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "488",
+      "termo": "MAROMBA",
+      "definicao": "Conjunto de vagens de feijão amarradas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "489",
+      "termo": "MARRAIA",
+      "definicao": "Bola de gude",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "490",
+      "termo": "MARRETEIRO",
+      "definicao": "Enganador, trapaceiro, vigarista",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "491",
+      "termo": "MARUEIRO",
+      "definicao": "Pessoa esperta, cheio de enrolada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "492",
+      "termo": "MARUIM",
+      "definicao": "Mosquito-pólvora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "493",
+      "termo": "MAS TÁ",
+      "definicao": "Expressão usada para demonstrar dúvida, desafio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "494",
+      "termo": "MASSA",
+      "definicao": "Agradável, bacana, bom, bonito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "495",
+      "termo": "MASSADA",
+      "definicao": "Espera",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "496",
+      "termo": "MASTIGADINHO",
+      "definicao": "Um forró mais acelerado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "497",
+      "termo": "MATA-FOME",
+      "definicao": "Árvore que produz um tipo de noz pequena",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "498",
+      "termo": "MATRACA",
+      "definicao": "Pessoa que fala sem parar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "499",
+      "termo": "MATURI",
+      "definicao": "Castanha verde do caju em formação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "500",
+      "termo": "MATUTAR",
+      "definicao": "Pensar. Refletir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "501",
+      "termo": "MÊ",
+      "definicao": "Letra M",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "502",
+      "termo": "MEDECÊ",
+      "definicao": "Máximo Divisor Comum",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "503",
+      "termo": "MEIOTA",
+      "definicao": "Meia garrafa de cachaça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "504",
+      "termo": "MELADO",
+      "definicao": "Bêbado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "505",
+      "termo": "MELAR",
+      "definicao": "Pegar um pedaço, um pouco, uma parte",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "506",
+      "termo": "MELOTO",
+      "definicao": "Sujeira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "507",
+      "termo": "MEMECÊ",
+      "definicao": "Mínimo Múltiplo Comum",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "508",
+      "termo": "MENINA",
+      "definicao": "Mulher cujo nome você não lembra ou não sabe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "509",
+      "termo": "MENINICE",
+      "definicao": "Infância",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "510",
+      "termo": "MENINO",
+      "definicao": "Homem cujo nome você não lembra ou não sabe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "511",
+      "termo": "MERCADINHO",
+      "definicao": "Supermercado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "512",
+      "termo": "MEROL",
+      "definicao": "Bebida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "513",
+      "termo": "MEU REI",
+      "definicao": "Cara, Amigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "514",
+      "termo": "MEUZOVO",
+      "definicao": "Expressão de discórdia, uma ova",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "515",
+      "termo": "MICARETA",
+      "definicao": "Carnaval fora de época",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "516",
+      "termo": "MIJÃO",
+      "definicao": "Artefato pirotécnico usado durante as festas juninas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "517",
+      "termo": "MILONGA",
+      "definicao": "Conversa inútil, fiada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "518",
+      "termo": "MINDIM",
+      "definicao": "Menor dedo da mão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "519",
+      "termo": "MISSE",
+      "definicao": "Grampo para prender o cabelo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "520",
+      "termo": "MOÇA",
+      "definicao": "Mulher virgem",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "521",
+      "termo": "MOCHILA",
+      "definicao": "Saco plástico para embalar mercadorias",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "522",
+      "termo": "MOCOTÓ",
+      "definicao": "Tornozelo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "523",
+      "termo": "MODEU",
+      "definicao": "Por minha causa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "524",
+      "termo": "MODE",
+      "definicao": "Modo. Por causa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "525",
+      "termo": "MOLAMBO",
+      "definicao": "Desajeitado, desarrumado, mal vestido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "526",
+      "termo": "MOLEIRA",
+      "definicao": "Espaço nos ossos da cabeça de criança",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "527",
+      "termo": "MONDONGO",
+      "definicao": "Tornozelo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "528",
+      "termo": "MONDRONGO",
+      "definicao": "Galo na cabeça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "529",
+      "termo": "MORAR DE RANCHO",
+      "definicao": "Morar de favor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "530",
+      "termo": "MORTA-FOME",
+      "definicao": "Avarento, guloso, esfomeado, pão-duro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "531",
+      "termo": "MOSQUITO",
+      "definicao": "Um tipo de busca-pé que não explode",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "532",
+      "termo": "MUCISSA",
+      "definicao": "Carne sem osso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "533",
+      "termo": "MUCUNZÁ",
+      "definicao": "Mungunzá. Canjica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "534",
+      "termo": "MUITCHO",
+      "definicao": "Muito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "535",
+      "termo": "MUNDICA",
+      "definicao": "Gente pobre, plebe rude",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "536",
+      "termo": "MUNGANGA",
+      "definicao": "Careta feia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "537",
+      "termo": "MUNGUNZÁ",
+      "definicao": "Canjica. Mingau de milho branco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "538",
+      "termo": "MURIÇOCA",
+      "definicao": "Mosquito, pernilongo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "539",
+      "termo": "MUTUCA",
+      "definicao": "Mosquito grande",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "540",
+      "termo": "NA LONA",
+      "definicao": "Em situação difícil. Sem dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "541",
+      "termo": "NA MARRA",
+      "definicao": "Contra a vontade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "542",
+      "termo": "NA TORA",
+      "definicao": "À força, na valentia",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "543",
+      "termo": "NA VERA",
+      "definicao": "Prá valer",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "544",
+      "termo": "NAS BIMBOCAS",
+      "definicao": "Bem longe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "545",
+      "termo": "NAS CARREIRAS",
+      "definicao": "Às pressas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "546",
+      "termo": "NÊ",
+      "definicao": "Letra N",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "547",
+      "termo": "NEGOÇA",
+      "definicao": "Palavra usada para referir-se a algo que você não lembra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "548",
+      "termo": "NERA",
+      "definicao": "Não era? Expressão utilizada no fim da frase",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "549",
+      "termo": "NESTANTE",
+      "definicao": "Neste instante. Agora a pouco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "550",
+      "termo": "NODA",
+      "definicao": "Nódoa. Mancha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "551",
+      "termo": "NOS CAFUNDOS DO JUDA",
+      "definicao": "Bem longe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "552",
+      "termo": "NUM FRESQUE NAO",
+      "definicao": "Pare com essa brincadeira!",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "553",
+      "termo": "Ô PÊGA",
+      "definicao": "Expressão de espanto, admiração",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "554",
+      "termo": "OBRAR",
+      "definicao": "Defecar, evacuar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "555",
+      "termo": "OFENDER",
+      "definicao": "Ferir, estragar, lesar, machucar, prejudicar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "556",
+      "termo": "OI",
+      "definicao": "Olhe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "557",
+      "termo": "OI ELA",
+      "definicao": "Saudação afetuosa, típica de Sergipe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "558",
+      "termo": "OI ELE",
+      "definicao": "Saudação afetuosa, típica de Sergipe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "559",
+      "termo": "OITÃO",
+      "definicao": "Parede lateral de uma casa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "560",
+      "termo": "OITCHO",
+      "definicao": "Oito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "561",
+      "termo": "OITEIRO",
+      "definicao": "Quintal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "562",
+      "termo": "OLHAR O CAROÇO DOS OLHOS",
+      "definicao": "Conhecer bem a pessoa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "563",
+      "termo": "OS ANOS",
+      "definicao": "Aniversário",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "564",
+      "termo": "OXE",
+      "definicao": "Oxente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "565",
+      "termo": "OXENTE",
+      "definicao": "Expressão usada quando a pessoa sente espanto ou surpresa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "566",
+      "termo": "ÔXENTE",
+      "definicao": "O mesmo que EPA!, expressão de espanto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "567",
+      "termo": "PÁ",
+      "definicao": "Osso Omoplata",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "568",
+      "termo": "PACAIO",
+      "definicao": "Cigarro de palha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "569",
+      "termo": "PAÇOCA",
+      "definicao": "Farofa feita com carne do sol",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "570",
+      "termo": "PAGAR AOS PEDAÇOS",
+      "definicao": "Pagar em parcelas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "571",
+      "termo": "PAGAR NA VALSA",
+      "definicao": "Pagar aos poucos, em parcelas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "572",
+      "termo": "PAI D'EGUA",
+      "definicao": "Porreta, legal, bacana",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "573",
+      "termo": "PAIA",
+      "definicao": "Ruim",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "574",
+      "termo": "PAINHO",
+      "definicao": "Pai",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "575",
+      "termo": "PAJEAR",
+      "definicao": "Vigiar, tomar conta de alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "576",
+      "termo": "PALMA",
+      "definicao": "Uma mão cheia de bananas. Planta usada para alimentar o gado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "577",
+      "termo": "PANÇA",
+      "definicao": "Abdome, barriga",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "578",
+      "termo": "PANO BRANCO",
+      "definicao": "Mancha branca na pele",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "579",
+      "termo": "PÃO CILINDRO",
+      "definicao": "Pão sovado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "580",
+      "termo": "PÃO CUIUDO",
+      "definicao": "Pão adormecido, do dia anterior, murcho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "581",
+      "termo": "PÃO JACÓ",
+      "definicao": "Pão francês",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "582",
+      "termo": "PÃO SOVADO",
+      "definicao": "Pão de massa fina",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "583",
+      "termo": "PAPA",
+      "definicao": "Mingau para criança",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "584",
+      "termo": "PAPANGÚ",
+      "definicao": "Bicho parente do lobisomem usado para assustar crianças",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "585",
+      "termo": "PAPA-VENTO",
+      "definicao": "Lagarto pequeno que vive na madeira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "586",
+      "termo": "PAPEIRA",
+      "definicao": "Caxumba",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "587",
+      "termo": "PAPOCAR",
+      "definicao": "Pipocar. Fazer ruído de estouro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "588",
+      "termo": "PAPOCO",
+      "definicao": "Pipoco, estrondo, ruído de estouro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "589",
+      "termo": "PARANGOLÉ",
+      "definicao": "Coisa ou objeto sem jeito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "590",
+      "termo": "PARA O ANO",
+      "definicao": "No próximo ano",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "591",
+      "termo": "PARA O MÊS",
+      "definicao": "No próximo mês",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "592",
+      "termo": "PASSADO",
+      "definicao": "Estragado, fora da validade, vencido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "593",
+      "termo": "PASSAR UMA SALIVA",
+      "definicao": "Mentir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "594",
+      "termo": "PASSA-RAIVA",
+      "definicao": "Mamão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "595",
+      "termo": "PASTINHA",
+      "definicao": "Franja",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "596",
+      "termo": "PASTORAR",
+      "definicao": "Vigiar, tomar conta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "597",
+      "termo": "PATETÊ",
+      "definicao": "Melação ocorrida depois de uma festa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "598",
+      "termo": "PÉ DE PAU",
+      "definicao": "Árvore",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "599",
+      "termo": "PÉ DE PLANTA",
+      "definicao": "Arbusto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "600",
+      "termo": "PEBA",
+      "definicao": "De baixa qualidade, mal feito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "601",
+      "termo": "PEBADO",
+      "definicao": "Lascado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "602",
+      "termo": "PECA",
+      "definicao": "Mulher estéril. Fruta que nasce com defeito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "603",
+      "termo": "PÉ-DE-MOLEQUE",
+      "definicao": "Guloseima feita com massa de puba",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "604",
+      "termo": "PÉ-DE-SERRA",
+      "definicao": "Forró autêntico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "605",
+      "termo": "PEDIR PENICO",
+      "definicao": "Desistir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "606",
+      "termo": "PEDRA 90",
+      "definicao": "Coisa excepcional, muito boa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "607",
+      "termo": "PÉ-DURO",
+      "definicao": "Pessoa sem habilidade para dançar. Cão vira-lata",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "608",
+      "termo": "PÊGA",
+      "definicao": "Palavra usada quando a pessoa se espanta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "609",
+      "termo": "PEGADO",
+      "definicao": "Colado, junto, preso, próximo, vizinho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "610",
+      "termo": "PEGAR NO TOMBO",
+      "definicao": "Empurrar o carro para ele funcionar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "611",
+      "termo": "PEGAR O BECO",
+      "definicao": "Ir embora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "612",
+      "termo": "PEGAR O CAMINHO DA ROÇA",
+      "definicao": "Ir embora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "613",
+      "termo": "PEGAR UM VENTO",
+      "definicao": "Sofrer uma hemorragia cerebral. Derrame",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "614",
+      "termo": "PEGAR UMA APOSTA",
+      "definicao": "Fazer uma aposta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "615",
+      "termo": "PEGAR UMAS CARNES",
+      "definicao": "Engordar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "616",
+      "termo": "PEIA",
+      "definicao": "Algo árduo, complexo, difícil",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "617",
+      "termo": "PEIDO-DE-VELHA",
+      "definicao": "Um tipo de artefato pirotécnico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "618",
+      "termo": "PEITAR",
+      "definicao": "Desafiar, enfrentar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "619",
+      "termo": "PEITICA",
+      "definicao": "Amolação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "620",
+      "termo": "PELAR",
+      "definicao": "Descascar, tirar a pele ou a casca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "621",
+      "termo": "PELEJAR",
+      "definicao": "Batalhar, combater, defender, forçar, insistir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "622",
+      "termo": "PENCA",
+      "definicao": "Conjunto de coisas, punhado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "623",
+      "termo": "PENSO",
+      "definicao": "Inclinado. Torto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "624",
+      "termo": "PERE",
+      "definicao": "Espere, pare",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "625",
+      "termo": "PEREBA",
+      "definicao": "Ferida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "626",
+      "termo": "PETROLHEIRO",
+      "definicao": "Petroleiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "627",
+      "termo": "PICADO",
+      "definicao": "Sarapatel, comida feita com miúdos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "628",
+      "termo": "PIÇARRA",
+      "definicao": "Cascalho. Terra misturada com areia e pedras",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "629",
+      "termo": "PIEGUENTO",
+      "definicao": "Pessoa ou criança que aborrece, de tanto pedir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "630",
+      "termo": "PILOMBETA",
+      "definicao": "Palombeta. Um tipo de peixe pequeno",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "631",
+      "termo": "PINAR",
+      "definicao": "Rotar, tirar sarro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "632",
+      "termo": "PINCENÊ",
+      "definicao": "Óculos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "633",
+      "termo": "PINDAÍBA",
+      "definicao": "Liso, sem dinheiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "634",
+      "termo": "PINGONGO",
+      "definicao": "Beirada, final",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "635",
+      "termo": "PINGUELA",
+      "definicao": "Ponte pequena ou improvisada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "636",
+      "termo": "PINICAR",
+      "definicao": "Causar coceira, espetar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "637",
+      "termo": "PINOTE",
+      "definicao": "Salto pequeno",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "638",
+      "termo": "PINTA-BRAVA",
+      "definicao": "Pessoa de conduta reprovável",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "639",
+      "termo": "PIOLA",
+      "definicao": "Ponta de cigarro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "640",
+      "termo": "PIPÔCO",
+      "definicao": "Estouro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "641",
+      "termo": "PIRATINHA",
+      "definicao": "Garrafa pequena de Rum Montila",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "642",
+      "termo": "PISA",
+      "definicao": "Espancamento, surra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "643",
+      "termo": "PISA-MANSO",
+      "definicao": "Pessoa que pisa ou age com cuidado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "644",
+      "termo": "PISTOLÃO",
+      "definicao": "Um tipo de artefato pirotécnico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "645",
+      "termo": "PITEU",
+      "definicao": "Mulher jovem e bonita",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "646",
+      "termo": "PITOCO",
+      "definicao": "Botão de equipamento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "647",
+      "termo": "PITU",
+      "definicao": "Um tipo de busca-pé",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "648",
+      "termo": "PIXOTOTINHO",
+      "definicao": "Bem pequenininho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "649",
+      "termo": "POCAR",
+      "definicao": "Estourar, pipocar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "650",
+      "termo": "POMBA LESA",
+      "definicao": "Alguém desligado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "651",
+      "termo": "POR HORA",
+      "definicao": "Por enquanto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "652",
+      "termo": "POR VIDA",
+      "definicao": "Constantemente, sempre",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "653",
+      "termo": "PRA DANAR",
+      "definicao": "Muito, grande quantidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "654",
+      "termo": "PRA PESTE",
+      "definicao": "Muito, grande quantidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "655",
+      "termo": "PRAIO",
+      "definicao": "Grifa. Ferramenta usada para manusear canos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "656",
+      "termo": "PRECISÃO",
+      "definicao": "Necessidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "657",
+      "termo": "PRENHA",
+      "definicao": "Prenhe, grávida",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "658",
+      "termo": "PRESEPADA",
+      "definicao": "Palhaçada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "659",
+      "termo": "PRESEPEIRA",
+      "definicao": "Pessoa saliente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "660",
+      "termo": "PRESEPEIO",
+      "definicao": "Espalhafatoso, escandaloso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "661",
+      "termo": "PRIMO CARNAL",
+      "definicao": "Primo de primeiro grau",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "662",
+      "termo": "PRISIACA",
+      "definicao": "Pessoa insistente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "663",
+      "termo": "PUBA",
+      "definicao": "Massa de mandioca fermentada. Polvilho azedo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "664",
+      "termo": "PUXAR DA PERNA",
+      "definicao": "Mancar ou ter problema físico",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "665",
+      "termo": "QUARTINHA",
+      "definicao": "Jarra de água, geralmente feita de barro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "666",
+      "termo": "QUARTOS",
+      "definicao": "Cadeiras, quadris",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "667",
+      "termo": "QUE NEM UM TRAQUE",
+      "definicao": "Ligeiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "668",
+      "termo": "QUE SÓ A PESTE",
+      "definicao": "Demais, grande quantidade",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "669",
+      "termo": "QUEBRA-QUEIXO",
+      "definicao": "Puxa-puxa. Cocada que gruda nos dentes",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "670",
+      "termo": "QUEBRAR A TRIPA GAITEIRA",
+      "definicao": "Gargalhar sem controle",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "671",
+      "termo": "QUEIJO COALHO",
+      "definicao": "Queijo feito de forma artesanal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "672",
+      "termo": "QUEIRO",
+      "definicao": "Dente siso, dente do juízo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "673",
+      "termo": "QUENTURA",
+      "definicao": "Calor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "674",
+      "termo": "RACHA",
+      "definicao": "Pelada, jogo de futebol",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "675",
+      "termo": "RADIE",
+      "definicao": "Baldrame. Viga de concreto que serve de base para paredes",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "676",
+      "termo": "RAJADA",
+      "definicao": "Sequência de gases exalados pelo ânus",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "677",
+      "termo": "RANGER",
+      "definicao": "Produzir ruído por atrito entre partes duras",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "678",
+      "termo": "RAPAPÉ",
+      "definicao": "Confusão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "679",
+      "termo": "RAPAZ",
+      "definicao": "Palavra utilizada para dirigir-se a um homem ou a uma mulher",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "680",
+      "termo": "RATA",
+      "definicao": "Gafe",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "681",
+      "termo": "RATAR",
+      "definicao": "Errar, falhar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "682",
+      "termo": "RÊ",
+      "definicao": "Letra R",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "683",
+      "termo": "REBENQUE",
+      "definicao": "Chicote pequeno",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "684",
+      "termo": "REBOLAR NO MATO",
+      "definicao": "Jogar fora, atirar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "685",
+      "termo": "REBORREIA",
+      "definicao": "Resto, coisa que não presta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "686",
+      "termo": "REGRA",
+      "definicao": "Menstruação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "687",
+      "termo": "REIMOSO",
+      "definicao": "Carregado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "688",
+      "termo": "REISADO",
+      "definicao": "Dança típica do período natalino",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "689",
+      "termo": "RELAR",
+      "definicao": "Ralar. Tocar de leve em algo ou alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "690",
+      "termo": "RELAR A FIVELA",
+      "definicao": "Dançar forró agarrado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "691",
+      "termo": "REMANCHAR",
+      "definicao": "Andar devagar, atrasar, demorar, tardar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "692",
+      "termo": "REMELA",
+      "definicao": "Secreção ocular",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "693",
+      "termo": "REMELEIXO",
+      "definicao": "Requebrado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "694",
+      "termo": "RENCA",
+      "definicao": "Grupo de pessoas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "695",
+      "termo": "RENTE",
+      "definicao": "Junto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "696",
+      "termo": "REPARE",
+      "definicao": "Olha só! Veja só!",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "697",
+      "termo": "RESGUARDO",
+      "definicao": "Período de repouso após o parto ou uma doença",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "698",
+      "termo": "RESPEITE",
+      "definicao": "Expressão usada quando uma coisa é muito boa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "699",
+      "termo": "RESSONAR",
+      "definicao": "Roncar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "700",
+      "termo": "RÉSTIA",
+      "definicao": "Sombra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "701",
+      "termo": "RIBA",
+      "definicao": "Acima. Cima. Em cima de",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "702",
+      "termo": "RIO CHEIO",
+      "definicao": "Pessoa que ocupa muito espaço",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "703",
+      "termo": "RIRRI",
+      "definicao": "Mesmo que fechicler, zíper",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "704",
+      "termo": "RISCA-FACA",
+      "definicao": "Bar ou baile onde sempre acontecem brigas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "705",
+      "termo": "ROÇAR",
+      "definicao": "Passar junto, tocar de leve; resvalar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "706",
+      "termo": "RODAGE",
+      "definicao": "Estrada boa, normalmente asfaltada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "707",
+      "termo": "RODILHA",
+      "definicao": "Espiral de pano para assentar a carga na cabeça",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "708",
+      "termo": "ROJÃO",
+      "definicao": "Peido barulhento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "709",
+      "termo": "ROLETE",
+      "definicao": "Pedaço de cana descascada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "710",
+      "termo": "RONCHA",
+      "definicao": "Marca de pancada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "711",
+      "termo": "ROTO",
+      "definicao": "Esfarrapado. Maltrapilho. Rasgado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "712",
+      "termo": "ROUBADINHA",
+      "definicao": "Manobra irregular no trânsito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "713",
+      "termo": "RUA DE",
+      "definicao": "É comum o uso da preposição de depois de Rua",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "714",
+      "termo": "RUGI RUGI",
+      "definicao": "Confusão, aperto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "715",
+      "termo": "RUMA",
+      "definicao": "Grande porção, muito, um monte, uma pilha de coisas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "716",
+      "termo": "RUMAR",
+      "definicao": "Arremessar, atirar, jogar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "717",
+      "termo": "SABACU",
+      "definicao": "Surra",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "718",
+      "termo": "SABUGO",
+      "definicao": "Flor do sabugueiro usada para fazer remédio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "719",
+      "termo": "SACOLEJAR",
+      "definicao": "Agitar, balançar, rebolar, sacudir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "720",
+      "termo": "SACUDIR",
+      "definicao": "Descartar, jogar fora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "721",
+      "termo": "SALIENTE",
+      "definicao": "Atrevido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "722",
+      "termo": "SALITRE",
+      "definicao": "Sal do mar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "723",
+      "termo": "SALSEIRO",
+      "definicao": "Confusão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "724",
+      "termo": "SALTO SOLTO",
+      "definicao": "Salto mortal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "725",
+      "termo": "SALVA",
+      "definicao": "Bandeja pequena e redonda",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "726",
+      "termo": "SAMANGO",
+      "definicao": "Soldado raso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "727",
+      "termo": "SANGRAR",
+      "definicao": "Transbordar água do açude ou tanque",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "728",
+      "termo": "SAPECAR",
+      "definicao": "Chamuscar, queimar, tostar, torrar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "729",
+      "termo": "SAPO ARROCHADO",
+      "definicao": "Pessoa com tórax avantajado e pernas finas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "730",
+      "termo": "SARAPATEL",
+      "definicao": "Comida preparada com muito molho e miúdos de porco",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "731",
+      "termo": "SAROLHO",
+      "definicao": "Um tipo de beiju salgado, seco e solto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "732",
+      "termo": "SARRABULHO",
+      "definicao": "Comida preparada com muito molho e miúdos de carneiro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "733",
+      "termo": "SARRAR",
+      "definicao": "Dar um amasso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "734",
+      "termo": "SARUÊ",
+      "definicao": "Gambá",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "735",
+      "termo": "SE ACABAR",
+      "definicao": "Morrer, perecer. Destruir-se, esgotar-se",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "736",
+      "termo": "SE AMARRAR",
+      "definicao": "Demorar, dificultar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "737",
+      "termo": "SE AVIAR",
+      "definicao": "Apressar-se",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "738",
+      "termo": "SE BATER",
+      "definicao": "Ter dificuldade para fazer algo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "739",
+      "termo": "SE FAZER",
+      "definicao": "Fingir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "740",
+      "termo": "SE LASCAR",
+      "definicao": "Arrebentar-se, dar-se mal, machucar-se",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "741",
+      "termo": "SE LENHAR",
+      "definicao": "Machucar-se, dar-se mal",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "742",
+      "termo": "SE ORIENTE",
+      "definicao": "Corrija-se. Tome jeito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "743",
+      "termo": "SE RESPEITE",
+      "definicao": "Tome vergonha!",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "744",
+      "termo": "SE SERVIR",
+      "definicao": "Usar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "745",
+      "termo": "SEBITE",
+      "definicao": "Criança ativa, esperta, inquieta",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "746",
+      "termo": "SEBOSO",
+      "definicao": "Imundo, porco, sujo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "747",
+      "termo": "SECURA",
+      "definicao": "Ansiedade, desejo intenso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "748",
+      "termo": "SEIXO",
+      "definicao": "Pedra redonda",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "749",
+      "termo": "SEM FUTURO",
+      "definicao": "Mau negócio, pessoa despreparada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "750",
+      "termo": "SENTIDO",
+      "definicao": "Aborrecido, magoado, melindrado, ofendido, triste",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "751",
+      "termo": "SENTINELA",
+      "definicao": "Velório",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "752",
+      "termo": "SEQUILHO",
+      "definicao": "Bolacha de goma. Biscoito feito com polvilho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "753",
+      "termo": "SI",
+      "definicao": "Letra S",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "754",
+      "termo": "SIBITE BALEADO",
+      "definicao": "Pessoa miúda",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "755",
+      "termo": "SINAL VERMELHO",
+      "definicao": "Menstruação",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "756",
+      "termo": "SOCORRO",
+      "definicao": "Pneu reserva. Pneu sobressalente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "757",
+      "termo": "SOPA",
+      "definicao": "Ônibus",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "758",
+      "termo": "SOSSEGAR O FACHO",
+      "definicao": "Acalmar-se. Ficar quieto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "759",
+      "termo": "SULISTA",
+      "definicao": "Quem nasce ou habita o Sudeste ou o Sul do Brasil",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "760",
+      "termo": "SUMIE",
+      "definicao": "Sumilher. Sofá",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "761",
+      "termo": "SUPETÃO",
+      "definicao": "De repente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "762",
+      "termo": "SUSTANÇA",
+      "definicao": "Energia dos alimentos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "763",
+      "termo": "TÁ CA PESTE",
+      "definicao": "Está danado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "764",
+      "termo": "TÁ DE FOGO",
+      "definicao": "Embriagado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "765",
+      "termo": "TÁ DE ROSCA",
+      "definicao": "Coisa difícil, demorada",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "766",
+      "termo": "TABARÉU",
+      "definicao": "Homem tímido ou de hábitos rústicos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "767",
+      "termo": "TABAROA",
+      "definicao": "Mulher tímida ou de hábitos rústicos",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "768",
+      "termo": "TABICA",
+      "definicao": "Pão tipo bengala",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "769",
+      "termo": "TABOCA",
+      "definicao": "Bambu. Decepção, negativa, recusa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "770",
+      "termo": "TABORETE DE FORRÓ",
+      "definicao": "Pessoa baixinha",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "771",
+      "termo": "TAIEIRA",
+      "definicao": "Manifestação folclórica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "772",
+      "termo": "TALAGADA",
+      "definicao": "Porção de bebida que se toma de uma vez",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "773",
+      "termo": "TAMBORETE",
+      "definicao": "Banco de madeira bem pequeno e baixo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "774",
+      "termo": "TAMPO",
+      "definicao": "Pedaço de pele cortada ou quase solta do corpo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "775",
+      "termo": "TANGER",
+      "definicao": "Espantar, expulsar. Dar impulso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "776",
+      "termo": "TANQUE",
+      "definicao": "Caixa d'água. Buraco cavado no chão para estocar água",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "777",
+      "termo": "TAPEAR",
+      "definicao": "Enganar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "778",
+      "termo": "TARECO",
+      "definicao": "Mentirinha. Biscoito redondo feito com farinha de trigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "779",
+      "termo": "TAREFA",
+      "definicao": "Unidade de área. Em Sergipe equivale a 3.052 metros quadrados",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "780",
+      "termo": "TARIMBA",
+      "definicao": "Cama desconfortável, rude, simples",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "781",
+      "termo": "TEIÚ",
+      "definicao": "Pequeno lagarto verde, com manchas negras",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "782",
+      "termo": "TEMPO DO RONCA",
+      "definicao": "Tempo antigo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "783",
+      "termo": "TERMO",
+      "definicao": "Área, cidade, distrito, região",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "784",
+      "termo": "TERREIRO",
+      "definicao": "Quintal de fazenda ou sítio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "785",
+      "termo": "TESAR",
+      "definicao": "Teimar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "786",
+      "termo": "TESTE",
+      "definicao": "Exame ou prova escolar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "787",
+      "termo": "TIBUNGAR",
+      "definicao": "Dar mergulho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "788",
+      "termo": "TIQUIM",
+      "definicao": "Coisa pouca",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "789",
+      "termo": "TIRINÊTE",
+      "definicao": "Movimentação, ocupação, sobrecarregado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "790",
+      "termo": "TITELA",
+      "definicao": "Peito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "791",
+      "termo": "TOCAR A BOMBA",
+      "definicao": "Falar mal de alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "792",
+      "termo": "TOLOQUINHO",
+      "definicao": "Cocô em forma cilíndrica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "793",
+      "termo": "TOMAR PRUMO",
+      "definicao": "Se corrigir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "794",
+      "termo": "TOMAR TENÊNCIA",
+      "definicao": "Tomar jeito",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "795",
+      "termo": "TOPAR",
+      "definicao": "Tropeçar. Tocar ou chocar-se com algo ou alguém",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "796",
+      "termo": "TORAR",
+      "definicao": "Arrebentar, despedaçar, estourar, explodir",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "797",
+      "termo": "TORRADO",
+      "definicao": "Rapé, tabaco em pó para cheirar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "798",
+      "termo": "TOTOTÓ",
+      "definicao": "Barco pequeno. Tem este nome devido ao barulho do motor",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "799",
+      "termo": "TOUREJAR",
+      "definicao": "Tourear. Namorar. Paquerar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "800",
+      "termo": "TRAMELA",
+      "definicao": "Pedaço de madeira que gira ao redor de um prego",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "801",
+      "termo": "TRANCILIM",
+      "definicao": "Corrente com pingente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "802",
+      "termo": "TRAQUE",
+      "definicao": "Peido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "803",
+      "termo": "TRAQUE DE BEBÉ",
+      "definicao": "Palito com pólvora usado nas festas juninas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "804",
+      "termo": "TRAQUE DE MASSA",
+      "definicao": "Estalo. Papel enrolado com areia e pólvora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "805",
+      "termo": "TRATANTE",
+      "definicao": "Diz-se daquele que não cumpre compromisso",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "806",
+      "termo": "TRECHO",
+      "definicao": "Quarteirão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "807",
+      "termo": "TRISCAR",
+      "definicao": "Tocar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "808",
+      "termo": "TRONCHO",
+      "definicao": "Desalinhado, torto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "809",
+      "termo": "TROPA",
+      "definicao": "Grande quantidade de filhos ou pessoas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "810",
+      "termo": "TUIA",
+      "definicao": "Tulha. Monte de fezes",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "811",
+      "termo": "HIFEM ARRIADO",
+      "definicao": "Tecla Underscore no teclado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "812",
+      "termo": "URUPEMBA",
+      "definicao": "Arupemba. Peneira",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "813",
+      "termo": "USURA",
+      "definicao": "Ambição, avareza",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "814",
+      "termo": "VAI SAIR",
+      "definicao": "Diz vou chegar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "815",
+      "termo": "VARÃO",
+      "definicao": "Estrado, lastro. Grade de madeira onde se assenta o colchão",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "816",
+      "termo": "VARAPAU",
+      "definicao": "Homem alto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "817",
+      "termo": "VAREITE",
+      "definicao": "Similar a Arre égua",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "818",
+      "termo": "VARIANTE",
+      "definicao": "Estrada alternativa, secundária",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "819",
+      "termo": "VEIO",
+      "definicao": "Velho. Amigo, camarada, colega",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "820",
+      "termo": "VELATÓRIO",
+      "definicao": "Velório",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "821",
+      "termo": "VELHACO",
+      "definicao": "Caloteiro, devedor, malandro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "822",
+      "termo": "VENTA",
+      "definicao": "Nariz",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "823",
+      "termo": "VERDOSO",
+      "definicao": "Fruto que não está bem maduro",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "824",
+      "termo": "VERMINOSO",
+      "definicao": "Fominha no futebol",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "825",
+      "termo": "VEXADO",
+      "definicao": "Apressado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "826",
+      "termo": "VIÇAR",
+      "definicao": "Mulher ou animal no cio",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "827",
+      "termo": "VIGIE",
+      "definicao": "Procure",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "828",
+      "termo": "VIRCHE",
+      "definicao": "Vige. Virgem Maria. Expressão de espanto",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "829",
+      "termo": "VISAGE",
+      "definicao": "Fantasma, aparição",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "830",
+      "termo": "VISAGEM",
+      "definicao": "Assombração, fantasma",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "831",
+      "termo": "VIU",
+      "definicao": "Entendi. Está certo. Entendeu? Ouviu?",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "832",
+      "termo": "VIXE",
+      "definicao": "Virgem Maria",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "833",
+      "termo": "VOINHA",
+      "definicao": "Avó",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "834",
+      "termo": "VOINHO",
+      "definicao": "Avô",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "835",
+      "termo": "VOLTA",
+      "definicao": "Corrente com pingente",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "836",
+      "termo": "VÔTE",
+      "definicao": "Mesmo que ARRE ÉGUA",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "837",
+      "termo": "VOTE",
+      "definicao": "Interjeição usada expressar espanto, repulsa, surpresa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "838",
+      "termo": "XEPEIRO",
+      "definicao": "Indivíduo que vive pedindo as coisas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "839",
+      "termo": "XERÉM",
+      "definicao": "Resíduo do milho",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "840",
+      "termo": "XEXEIRO",
+      "definicao": "Caloteiro. Mal pagador",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "841",
+      "termo": "XEXÉU",
+      "definicao": "Indivíduo com o cabelo arrepiado",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "842",
+      "termo": "XEXO",
+      "definicao": "Seixo. Calotear. Não pagar",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "843",
+      "termo": "XIMÃO",
+      "definicao": "Indivíduo que olha demais para a comida de outra pessoa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "844",
+      "termo": "XIMAR",
+      "definicao": "Olhar demais para a comida de outra pessoa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "845",
+      "termo": "XIMONA",
+      "definicao": "Mulher que olha demais para a comida de outra pessoa",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "846",
+      "termo": "XOTAR",
+      "definicao": "Enxotar, expulsar, mandar embora",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "847",
+      "termo": "XÔXO",
+      "definicao": "Franzino, miúdo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "848",
+      "termo": "XUMBREGAR",
+      "definicao": "Trocar carícias íntimas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "849",
+      "termo": "YPICILONE",
+      "definicao": "Letra Y",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "850",
+      "termo": "ZABUMBA",
+      "definicao": "Dança folclórica",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "851",
+      "termo": "ZAMBETA",
+      "definicao": "De pernas tortas",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "852",
+      "termo": "ZAROIO",
+      "definicao": "Zarolho. Estrábico, vesgo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "853",
+      "termo": "ZERADO",
+      "definicao": "Artigo novo",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "854",
+      "termo": "ZOADA",
+      "definicao": "Barulho, confusão, gritaria, zumbido",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    },
+    {
+      "id": "855",
+      "termo": "ZUADENTO",
+      "definicao": "Barulhento",
+      "categoria": "",
+      "exemplos": [],
+      "tags": []
+    }
+  ]
+}
